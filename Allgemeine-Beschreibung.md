@@ -34,9 +34,9 @@ Die wesentlichen Eigenschaften der FZ 100 LSL-Serie sind:
 
 Durch die Verwendung eines aussen anschaltbaren Kondensator kann die dynamische Störsicherheit noch weiter gesteigert werden.
 
-Die integrierten Schaltungen der Serie FZ 100 von Siemens sind kompatibel mit der Serie FZ 100 von Valvo, sowie der Serie MZ 100 von Tesla<sup>[1](#footnote1)</sup>
- und teilweise kompatibel mit Schaltungen von Teledyne<sup>[2](#footnote2)</sup>
- der Serie 300 sowie Ferranti<sup>[3](#footnote3)</sup> in UK.
+Die integrierten Schaltungen der Serie FZ 100 von Siemens sind kompatibel mit der Serie FZ 100 von Valvo, sowie der Serie MZ 100 von Tesla<sup name="a1">[1](#f1)</sup>
+ und teilweise kompatibel mit Schaltungen von Teledyne<sup name="a2">[2](#f2)</sup>
+ der Serie 300 sowie Ferranti<sup name="a3">[3](#f3)</sup> in UK.
 
 ## Literatur
 * W. Hille, O. Schneider, K. Großmann, K. Lensch: _Elektro-Fachkunde 2: Energietechnik_. Springer-Verlag. 2013. [ISBN 3322872092](https://books.google.de/books?id=M-x_BwAAQBAJ&lpg=PA276&dq=dtzl%20lsl&hl=de&pg=PA277#v=onepage&q&f=false)
@@ -46,6 +46,6 @@ Die integrierten Schaltungen der Serie FZ 100 von Siemens sind kompatibel mit de
 * [Langsame störsichere Logik](https://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik) - (Wikipedia)
 
 ## Einzelnachweise
-* <a name="footnote1">1</a> TESLA Integrated Circuits; [MZ100 Datenblätter](http://www.tesla-ic.com/cat/digital/dtl/)
-* <a name="footnote1">2</a> ic-ts-histo.de; von Ingo Sangmeister; [Vergleich der deutschen FZ100- Familie mit der 300er USA-Reihe](http://www.ic-ts-histo.de/fad/ics/lsl/lslvergl.htm)
-* <a name="footnote1">3</a> control.com; by Gentlemansparks; [Looking for a functional datasheets of FZH291, FZH305, FZK101](https://control.com/thread/1026198445)
+1. <b name="f1"></b>[↑](#a1) [Digital integrate circuits - DTL](http://www.tesla-ic.com/cat/digital/dtl/) Datenblätter von [TESLA Integrated Circuits](http://www.tesla-ic.com)
+2. <b name="f2"></b>[↑](#a2) Ingo Sangmeister: [Vergleich der deutschen FZ100-Familie mit der 300er USA-Reihe](http://www.ic-ts-histo.de/fad/ics/lsl/lslvergl.htm) auf [ic-ts-histo.de](http://www.ic-ts-histo.de)
+3. <a name="f3"></a>[↑](#a3) Gentlemansparks: [Looking for a functional datasheets of FZH291, FZH305, FZK101](http://control.com/thread/1026198445) @control.com
