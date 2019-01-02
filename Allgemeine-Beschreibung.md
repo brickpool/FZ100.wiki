@@ -45,8 +45,8 @@ Die integrierten Schaltungen der Serie FZ 100 von Siemens sind kompatibel mit de
 * [Langsame störsichere Logik](https://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik) - (Wikipedia)
 
 ## Einzelnachweise
-1. <b name="f1"></b>[↑](#a1) [Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS](https://www.mikrocontroller.net/attachment/60068/Digitale_Schaltungen_1974_75.pdf) Seite 384. Archiv der [Siemens AG](http://www.siemens.com/shi)
-2. <b name="f2"></b>[↑](#a2) [Professionelle Integrierte Schaltungen, Mikroprozessoren](http://www.ceipsa.com/datasheet/FZH111.pdf) April 1983, Seite 52-53. Produktprogramm von Valvo
-3. <b name="f3"></b>[↑](#a3) [Digital integrate circuits - DTL](http://www.tesla-ic.com/cat/digital/dtl/) Datenblätter von [TESLA Integrated Circuits](http://www.tesla-ic.com)
-4. <b name="f4"></b>[↑](#a4) Ingo Sangmeister: [Vergleich der deutschen FZ100-Familie mit der 300er USA-Reihe](http://www.ic-ts-histo.de/fad/ics/lsl/lslvergl.htm) auf [ic-ts-histo.de](http://www.ic-ts-histo.de)
-5. <a name="f5"></a>[↑](#a5) Gentlemansparks: [Looking for a functional datasheets of FZH291, FZH305, FZK101](http://control.com/thread/1026198445) @control.com
+1. <b name="f1"></b>[^](#a1) [Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS](https://www.mikrocontroller.net/attachment/60068/Digitale_Schaltungen_1974_75.pdf). Seite 384. Archiv der [Siemens AG](http://www.siemens.com/shi)
+2. <b name="f2"></b>[^](#a2) [Professionelle Integrierte Schaltungen, Mikroprozessoren](http://www.ceipsa.com/datasheet/FZH111.pdf). April 1983, Seite 52-53. Produktprogramm von Valvo
+3. <b name="f3"></b>[^](#a3) [Digital integrate circuits - DTL](http://www.tesla-ic.com/cat/digital/dtl/). Datenblätter von [TESLA Integrated Circuits](http://www.tesla-ic.com)
+4. <b name="f4"></b>[^](#a4) Ingo Sangmeister: [Vergleich der deutschen FZ100-Familie mit der 300er USA-Reihe](http://www.ic-ts-histo.de/fad/ics/lsl/lslvergl.htm). Abgerufen auf [ic-ts-histo.de](http://www.ic-ts-histo.de)
+5. <a name="f5"></a>[^](#a5) Gentlemansparks: [Looking for a functional datasheets of FZH291, FZH305, FZK101](http://control.com/thread/1026198445). Forumseintrag bei control.com
