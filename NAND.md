@@ -3,10 +3,10 @@ Typ | Funktion
 --- | ---
 [FZH101/105](FZH101) | 4 **NAND-Gatter** mit je 2 Eingängen
 [FZH111/115](FZH111) | 4 **NAND-Gatter** mit je 2 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss
-FZH121/125 | 2 **NAND-Gatter** mit je 5 Eingängen
-FZH131/135 | 2 **NAND-Gatter** mit je 5 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss
-FZH141/145 | 2 **NAND-Leistungsgatter** mit je 5 Eingängen und zusätzlichem Basisanschluss
-FZH171/175 | 2 **NAND-Gatter** mit je 4 Eingängen, Expander-Eingang und zusätzlichem Basisanschluss
+[FZH121/125](FZH121) | 2 **NAND-Gatter** mit je 5 Eingängen
+[FZH131/135](FZH131) | 2 **NAND-Gatter** mit je 5 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss
+[FZH141/145](FZH141) | 2 **NAND-Leistungsgatter** mit je 5 Eingängen und zusätzlichem Basisanschluss
+[FZH171/175](FZH171) | 2 **NAND-Gatter** mit je 4 Eingängen, Expander-Eingang und zusätzlichem Basisanschluss
 FZH191/195 | 3 **NAND-Gatter** mit je 3 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss
 FZH211/215 | 4 **NAND-Gatter** mit je 2 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss, mit offenem Kollektor
 FZH231/235 | 2 **NAND-Gatter** mit je 5 Eingängen und zusätzlichem Basisanschluss, mit offenem Kollektor
