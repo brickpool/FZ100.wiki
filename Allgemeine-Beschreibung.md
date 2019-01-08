@@ -4,9 +4,9 @@ Die Grundschaltungen dieser Serie wurden in Hinblick auf optimale Störsicherhei
 
 [[images/Grundschaltung.png]]
 
-Die Z-Diode dient zur Verschiebung des Pegels am Ausgang des Diodengatters und bewirkt, dass die Inverterstufe bei Anlegen des L-Potenzials (Low) an mindestens einem Eingang des Diodengatters mit Sicherheit gesperrt ist. Steuert man alle Eingänge, A ... B im Bild, mit dem H-Potenzial (High) an, dann sind alle drei Gatterdioden gesperrt. Offene Eingänge entsprechen funktionsmäßig solchen, die an High liegen. Die Inverterstufe wird über den 10k Widerstand, die Z-Diode und zwei hintereinander geschalteten Transistoren (Multi-Emitter) durchgesteuert, die zusammen die Eingangsbelastbarkeit (Fan-In) erhöhen.
+Die Z-Diode dient zur Verschiebung des Pegels am Ausgang des Diodengatters und bewirkt, dass die Inverterstufe bei Anlegen des L-Potenzials (Low) an mindestens einem Eingang des Diodengatters mit Sicherheit gesperrt ist. Steuert man alle Eingänge, A ... B im Bild, mit dem H-Potenzial (High) an, dann sind die zugehörigen Gatterdioden gesperrt. Offene Eingänge entsprechen funktionsmäßig solchen, die an High liegen. Die Inverterstufe wird über den 10k Widerstand, die Z-Diode und zwei hintereinander geschalteten Transistoren (Multi-Emitter) durchgesteuert, die zusammen die Eingangsbelastbarkeit (Fan-In) erhöhen.
 
-Die Eingangsschwelle wird durch die Summe der Schwellspannungen von zwei SI-PN-Übergangen des Diodengatters, der Z-Diode und den zwei SI-PN-Übergängen der Multi-Emitter-Transistoren gebildet. Zur Erhöhung der Ausgangsbelastbarkeit (Fan-Out) ist am Ausgang eine Gegentaktendstufe vorgesehen. Der Ausgangspegel im L-Zustand entspricht der Summe der Sättigungsspannungen zweier übersteuerten Transistoren. Der Ausgangspegel im H-Zustand wird durch den 390 Ohm Widerstand im Kollektorkreis und die Sättigungsspannung des oberen Transistors (High-Side-Switch Transistor) bestimmt. 
+Die Eingangsschwelle wird durch die Summe der Schwellspannungen von zwei SI-PN-Übergangen des Diodengatters, der Z-Diode und den zwei SI-PN-Übergängen der Multi-Emitter-Transistoren gebildet. Zur Erhöhung der Ausgangsbelastbarkeit (Fan-Out) ist am Ausgang eine Gegentaktendstufe vorgesehen. Der Ausgangspegel im L-Zustand entspricht der Summe der Sättigungsspannung eines übersteuerten Transistoren und eines SI-PN-Überganges. Der Ausgangspegel im H-Zustand wird durch den 390 Ohm Widerstand im Kollektorkreis und die Sättigungsspannung des Transistors vom Emitterfolger der Gegentakt-Endstufe bestimmt. 
 
 Sämtliche Schaltungen der FZ 100 LSL-Serie wurden im Kunststoff-Steckgehäuse nach DIN 41866 geliefert:
 
@@ -45,8 +45,8 @@ Die integrierten Schaltungen der Serie FZ 100 von Siemens sind kompatibel mit de
 * [Langsame störsichere Logik](https://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik) - (Wikipedia)
 
 ## Einzelnachweise
-1. <b name="f1"></b>[^](#a1) [Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS](https://www.mikrocontroller.net/attachment/60068/Digitale_Schaltungen_1974_75.pdf). Seite 384. Archiv der [Siemens AG](http://www.siemens.com/shi)
-2. <b name="f2"></b>[^](#a2) [Professionelle Integrierte Schaltungen, Mikroprozessoren](http://www.ceipsa.com/datasheet/FZH111.pdf). April 1983, Seite 52-53. Produktprogramm von Valvo
-3. <b name="f3"></b>[^](#a3) [Digital integrate circuits - DTL](http://www.tesla-ic.com/cat/digital/dtl/). Datenblätter von [TESLA Integrated Circuits](http://www.tesla-ic.com)
-4. <b name="f4"></b>[^](#a4) Ingo Sangmeister: [Vergleich der deutschen FZ100-Familie mit der 300er USA-Reihe](http://www.ic-ts-histo.de/fad/ics/lsl/lslvergl.htm). Abgerufen auf [ic-ts-histo.de](http://www.ic-ts-histo.de)
-5. <a name="f5"></a>[^](#a5) Gentlemansparks: [Looking for a functional datasheets of FZH291, FZH305, FZK101](http://control.com/thread/1026198445). Forumseintrag bei control.com
+1. <b name="f1"></b>[^](#a1)[Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS](https://www.mikrocontroller.net/attachment/60068/Digitale_Schaltungen_1974_75.pdf). Seite 384. Archiv der [Siemens AG](http://www.siemens.com/shi)
+2. <b name="f2"></b>[^](#a2)[Professionelle Integrierte Schaltungen, Mikroprozessoren](http://www.ceipsa.com/datasheet/FZH111.pdf). April 1983, Seite 52-53. Produktprogramm von Valvo
+3. <b name="f3"></b>[^](#a3)[Digital integrate circuits - DTL](http://www.tesla-ic.com/cat/digital/dtl/). Datenblätter von [TESLA Integrated Circuits](http://www.tesla-ic.com)
+4. <b name="f4"></b>[^](#a4)Ingo Sangmeister: [Vergleich der deutschen FZ100-Familie mit der 300er USA-Reihe](http://www.ic-ts-histo.de/fad/ics/lsl/lslvergl.htm). Abgerufen auf [ic-ts-histo.de](http://www.ic-ts-histo.de)
+5. <a name="f5"></a>[^](#a5)Gentlemansparks: [Looking for a functional datasheets of FZH291, FZH305, FZK101](http://control.com/thread/1026198445). Forumseintrag bei control.com
