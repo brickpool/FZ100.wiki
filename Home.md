@@ -14,7 +14,7 @@ Viel Spaß beim Stöbern in den FZ 100 LSL-Serie.
 
 ## Hinweis für die Beiträge
 Bitte beachten Sie den Haftungsausschluss und den Hinweis an Rechteinhaber:
-* Dieses Werk ist lizenziert unter einer <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Namensnennung - Nicht-kommerziell - Weitergabe unter gleichen Bedingungen 4.0 International Lizenz</a>. 
+* Dieses Werk ist lizenziert unter einer <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/deed.de">Creative Commons Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International Lizenz</a>.
 * Alle anderen hier genannten Produkte, Logos und Firmennamen sind möglicherweise Marken ihrer jeweiligen Eigentümer. 
 
 ## Siehe auch

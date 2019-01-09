@@ -7,10 +7,10 @@ Typ | Funktion
 [FZH131/135](FZH131) | 2 **NAND-Gatter** mit je 5 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss
 [FZH141/145](FZH141) | 2 **NAND-Leistungsgatter** mit je 5 Eingängen und zusätzlichem Basisanschluss
 [FZH171/175](FZH171) | 2 **NAND-Gatter** mit je 4 Eingängen, Expander-Eingang und zusätzlichem Basisanschluss
-FZH191/195 | 3 **NAND-Gatter** mit je 3 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss
+[FZH191/195](FZH191) | 3 **NAND-Gatter** mit je 3 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss
 FZH211/215 | 4 **NAND-Gatter** mit je 2 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss, mit offenem Kollektor
 FZH231/235 | 2 **NAND-Gatter** mit je 5 Eingängen und zusätzlichem Basisanschluss, mit offenem Kollektor
-FZH241/245 | 2 **NAND-Schmitt-Trigger** mit je 4 Eingängen, Expander-Eingang und zusätzlichem Basisanschluss
+[FZH241/245](FZH241) | 2 **NAND-Schmitt-Trigger** mit je 4 Eingängen, Expander-Eingang und zusätzlichem Basisanschluss
 
 ## Beschreibung
 Bei einem NAND-Gatter nimmt der Ausgang nur dann den Wert _Low_ an, wenn alle Eingänge gleichzeitig _High_ sind.

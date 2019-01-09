@@ -1,6 +1,7 @@
 * [Home](Home)
 * Allgemeines
   * [Allgemeine Beschreibung](Allgemeine-Beschreibung)
-  * Funktionen
-    * [NAND](NAND)
-    * [Sonstige Gatter](Sonstige-Gatter)
+  * [Lizenzvereinbarung](http://github.com/brickpool/FZ100/blob/master/LICENSE.md)
+* Funktionen
+  * [NAND](NAND)
+  * [Sonstige Gatter](Sonstige-Gatter)
