@@ -1,4 +1,4 @@
 ## Sonstige Gatter
-
-### IC's
-- FZH261 / FZH265 - 2 **NAND-Gatter** und 4 **Inverter**
+Typ | Funktion
+--- | ---
+FZH261/265 | 2 **NAND-Gatter** und 4 **Inverter**
