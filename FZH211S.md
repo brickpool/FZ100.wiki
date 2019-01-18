@@ -11,7 +11,7 @@ Bei jedem Gatter wird der Ausgang _hochohmig_ sein (H-Pegel), wenn einer oder be
 
 Alle NAND-Gatter können unabhängig voneinander mit positiver Logik verwendet werden.
 
-Die Eingangsschwelle ist umschaltbar auf LSL-, TTL-, und CMOS-Pegel, in Abhängigkeit von der verwendeten Speisespannung. Die zulässige Spannung am Ausgang Q beträgt maximal 30V, der Strom maximal 150mA. Die zulässige Eingangsspannung beträgt 30V.
+Die Eingangsschwelle ist umschaltbar auf LSL-, TTL-, und CMOS-Pegel, in Abhängigkeit von der verwendeten Speisespannung. Die zulässige Spannung am Ausgang Q beträgt maximal 30V, der Strom maximal 150mA. Die zulässige Eingangsspannung beträgt 30V. Die Summe der Ausgangsströme pro Gehäuse darf bei **FZH211S*** 400mA und 350mA bei **FZH215S** nicht überschreiten. 
 
 ## Anschlussbild, Ansicht von oben
 
@@ -27,11 +27,11 @@ H | H | L
 x | x | H
 
 ## Anwendung
-Treiber bis 30V/150 mA, Releaistreiber und Pegelwandler.
+Treiber bis 30V/150 mA, Relaistreiber und Pegelwandler.
 
 Mit den Ausgängen sind [Wired-AND-Verknüpfungen](http://de.wikipedia.org/wiki/Wired-AND) möglich. Bei Wired-AND-Verknüpfung und N-Beschaltung müssen gleichgroße Kapazitäten Cn verwendet werden. Der gemeinsamen Kollektorwiderstandes Rk berechnet sich aus dem Spannungshub und den Eingangs- und Ausgangströmen nach folgender Formel:
 
-  Rk = (Us - Uq) / (n * Iq + N * Ii)
+`Rk = (Us - Uq) / (n * Iq + N * Ii)`
   
 Wobei:
 * Us = Versorgungsspannung
@@ -42,26 +42,26 @@ Wobei:
 * N = Anzahl der angeschlossenen Eingänge
 
 ## Technische Daten
-Kenndaten<sup name="a1">[1](#f1)</sup> | 12V | 15V | Einheit
+Kenndaten<sup name="a1">[1](#f1)</sup> | 5V | 12,15,24V | Einheit
 --- | --- | --- | ---
 Eingangslastfaktor | 1 | 1 | LE
 Ausganglastfaktor<sup name="a2">[2](#f2)</sup> | 10 | 10 | LE
-Signal-Laufzeit | 175 | 195 | ns
-H-Störsicherheit | 5 | 8 | V
-L-Störsicherheit | 5 | 5 | V
+Signal-Laufzeit | ./. | 550 | ns
+Speisespannung<sup name="a2">[2](#f2)</sup>,<sup name="a3">[3](#f3)</sup>,<sup name="a6">[6](#f6)</sup> | 4-7 | 9-30 | V
+H-Eingangsspannung<sup name="a2">[2](#f2)</sup> | 2 | 8 | V
+L-Eingangsspannung<sup name="a3">[3](#f3)</sup> | 0,8 | 6 | V
+Statische Störsicherheit | 1 | 5 | V
+L-Ausgangsspannung | 0,7 | 1 | V
 H-Eingangsstrom<sup name="a3">[3](#f3),</sup><sup name="a4">[4](#f4)</sup> | 1 | 1 | µA
-L-Eingangsstrom<sup name="a4">[4](#f4)</sup> | -0,8 | -1 | mA
-H-Basisstrom<sup name="a3">[3](#f3),</sup><sup name="a4">[7](#f4)</sup> | 4 | 4 | µA
-L-Basisstrom<sup name="a3">[3](#f3),</sup><sup name="a4">[7](#f4)</sup> | -6 | -7,2 | mA
-Speisestrom<sup name="a6">[6](#f6)</sup> | 0,4 | 1,4 | mA
-Leistungaufnahme<sup name="a6">[6](#f6)</sup> | 18 | 30 | mW
+L-Eingangsstrom<sup name="a4">[4](#f4)</sup> | -5 | -5 | µA
+Speisestrom<sup name="a6">[6](#f6)</sup> | 3 | 3 | mA
 
 1. <b name="f1"></b>[^](#a1)typische Werte
 2. <b name="f2"></b>[^](#a2)untere Grenze
 3. <b name="f3"></b>[^](#a3)obere Grenze
 4. <b name="f4"></b>[^](#a4)pro Eingang
 5. <b name="f5"></b>[^](#a5)pro Ausgang
-6. <b name="f6"></b>[^](#a6)pro Gatter
+6. <b name="f6"></b>[^](#a6)pro Gehäuse
 7. <b name="f7"></b>[^](#a7)pro N-Anschluss
 
 ## Siehe auch

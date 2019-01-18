@@ -1,11 +1,12 @@
 ## Typenübersicht Inverter-Gatter
 Typ | Funktion
 --- | ---
-FZH261/265 | 4 **Inverter** und 2 **NAND-Gatter**
+FZH201/205 | 6 **Inverter** mit Strobeeingängen
+FZH261/265 | 2 **NAND-Gatter** mit je 2 Eingängen und 4 **Inverter**
 
 ## Beschreibung
 
-Ein Inverter, auch als Komplement-Gatter oder Nicht-Gatter bezeichnet, ist ein Gatter mit einem Eingang und einem Ausgang. Liegt ein High am Eingang an, so ist der Ausgang Low. Ein Low am Eingang erzeugt ein High am Ausgang.
+Ein Inverter, auch als Komplement-Gatter oder Nicht-Gatter bezeichnet, ist ein Gatter mit einem Eingang und einem Ausgang. Liegt ein _High_ am Eingang an, so ist der Ausgang _Low_. Ein _Low_ am Eingang erzeugt ein _High_ am Ausgang.
 
 ## Funktionstabelle
 A | Q
