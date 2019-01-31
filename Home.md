@@ -10,7 +10,7 @@ Im Wiki finden Sie Informationen rund um die DTLZ-Bausteine der FZ 100 LSL-Serie
 
 Die Typen sind einerseits nach Seriennummer als auch nach Funktionen sortiert. Damit findet man schnell die gesuchte Information zum jeweiligen Schaltkreis. Die Kurzbeschreibungen enthalten grundsätzliche Kenndaten sowie eine kurze Beschreibung zur Beschaltung und zum Einsatzgebiet des jeweiligen Schaltkreises. Zur Realisierung neuer Schaltungen sollte das Hersteller-Datenbuch bzw. die zugehörigen Datenblätter angeschaut werden, welche teilweise in Form eines externen Links bereit stehen.
 
-Viel Spaß beim Stöbern in den FZ 100 LSL-Serie.
+Viel Spaß beim Stöbern in der FZ 100 LSL-Serie.
 
 ## Hinweis für die Beiträge
 Bitte beachten Sie den Haftungsausschluss und den Hinweis an Rechteinhaber:
