@@ -1,17 +1,17 @@
-## FZH211S/215S - Vier NAND-Treiber mit je zwei Eingängen und N-Anschluss
+## FZH211S/215S - Vier NAND-Treiber mit je zwei EingÃ¤ngen und N-Anschluss
 Typ | Temperaturbereich
 --- | ---
-FZH211S | 0 ... 75 °C
-FZH215S | -25 ... +85 °C
+FZH211S | 0 ... 75 Â°C
+FZH215S | -25 ... +85 Â°C
 
 ## Beschreibung
-Dieser Bausteintyp enthält vier getrennte NAND-Treiber mit je 2 Eingängen und [offenem Kollektor](http://de.wikipedia.org/wiki/Open-Collector-Ausgang), davon 2 Gatter mit zusätzlichem Basisanschluss (N-Anschluss) zur Verzögerung.
+Dieser Bausteintyp enthÃ¤lt vier getrennte NAND-Treiber mit je 2 EingÃ¤ngen und [offenem Kollektor](http://de.wikipedia.org/wiki/Open-Collector-Ausgang), davon 2 Gatter mit zusÃ¤tzlichem Basisanschluss (N-Anschluss) zur VerzÃ¶gerung.
 
-Bei jedem Gatter wird der Ausgang _hochohmig_ sein (H-Pegel), wenn einer oder beide Eingängen auf _Low_ sind. Sind beide Eingänge _High_, wird der Ausgang _niederohmig_ sein (L-Pegel).
+Bei jedem Gatter wird der Ausgang _hochohmig_ sein (H-Pegel), wenn einer oder beide EingÃ¤ngen auf _Low_ sind. Sind beide EingÃ¤nge _High_, wird der Ausgang _niederohmig_ sein (L-Pegel).
 
-Alle NAND-Gatter können unabhängig voneinander mit positiver Logik verwendet werden.
+Alle NAND-Gatter kÃ¶nnen unabhÃ¤ngig voneinander mit positiver Logik verwendet werden.
 
-Die Eingangsschwelle ist umschaltbar auf LSL-, TTL-, und CMOS-Pegel, in Abhängigkeit von der verwendeten Speisespannung. Die zulässige Spannung am Ausgang Q beträgt maximal 30V, der Strom maximal 150mA. Die zulässige Eingangsspannung beträgt 30V. Die Summe der Ausgangsströme pro Gehäuse darf bei **FZH211S*** 400mA und 350mA bei **FZH215S** nicht überschreiten. 
+Die Eingangsschwelle ist umschaltbar auf LSL-, TTL-, und CMOS-Pegel, in AbhÃ¤ngigkeit von der verwendeten Speisespannung. Die zulÃ¤ssige Spannung am Ausgang Q betrÃ¤gt maximal 30V, der Strom maximal 150mA. Die zulÃ¤ssige Eingangsspannung betrÃ¤gt 30V. Die Summe der AusgangsstrÃ¶me pro GehÃ¤use darf bei **FZH211S*** 400mA und 350mA bei **FZH215S** nicht Ã¼berschreiten. 
 
 ## Anschlussbild, Ansicht von oben
 
@@ -29,7 +29,7 @@ x | x | H
 ## Anwendung
 Treiber bis 30V/150 mA, Relaistreiber und Pegelwandler.
 
-Mit den Ausgängen sind [Wired-AND-Verknüpfungen](http://de.wikipedia.org/wiki/Wired-AND) möglich. Bei Wired-AND-Verknüpfung und N-Beschaltung müssen gleichgroße Kapazitäten Cn verwendet werden. Der gemeinsamen Kollektorwiderstandes Rk berechnet sich aus dem Spannungshub und den Eingangs- und Ausgangströmen nach folgender Formel:
+Mit den AusgÃ¤ngen sind [Wired-AND-VerknÃ¼pfungen](http://de.wikipedia.org/wiki/Wired-AND) mÃ¶glich. Bei Wired-AND-VerknÃ¼pfung und N-Beschaltung mÃ¼ssen gleichgroÃŸe KapazitÃ¤ten Cn verwendet werden. Der gemeinsame Kollektorwiderstand Rk berechnet sich aus dem Spannungshub und den Eingangs- und AusgangstrÃ¶men nach folgender Formel:
 
 `Rk = (Us - Uq) / (n * Iq + N * Ii)`
   
@@ -38,8 +38,8 @@ Wobei:
 * Uq = Ausgangsspannung
 * Iq = Ausgangsstrom
 * Ii = Eingangsstrom
-* n = Anzahl der AND-Verknüpfungen (für Low: n = 1 und Iq = 150mA)
-* N = Anzahl der angeschlossenen Eingänge
+* n = Anzahl der AND-VerknÃ¼pfungen (fÃ¼r Low: n = 1 und Iq = 150mA)
+* N = Anzahl der angeschlossenen EingÃ¤nge
 
 ## Technische Daten
 Kenndaten<sup name="a1">[1](#f1)</sup> | 5V | 12,15,24V | Einheit
@@ -50,10 +50,10 @@ Signal-Laufzeit | ./. | 550 | ns
 Speisespannung<sup name="a2">[2](#f2)</sup>,<sup name="a3">[3](#f3)</sup>,<sup name="a6">[6](#f6)</sup> | 4-7 | 9-30 | V
 H-Eingangsspannung<sup name="a2">[2](#f2)</sup> | 2 | 8 | V
 L-Eingangsspannung<sup name="a3">[3](#f3)</sup> | 0,8 | 6 | V
-Statische Störsicherheit | 1 | 5 | V
+Statische StÃ¶rsicherheit | 1 | 5 | V
 L-Ausgangsspannung | 0,7 | 1 | V
-H-Eingangsstrom<sup name="a3">[3](#f3),</sup><sup name="a4">[4](#f4)</sup> | 1 | 1 | µA
-L-Eingangsstrom<sup name="a4">[4](#f4)</sup> | -5 | -5 | µA
+H-Eingangsstrom<sup name="a3">[3](#f3),</sup><sup name="a4">[4](#f4)</sup> | 1 | 1 | ÂµA
+L-Eingangsstrom<sup name="a4">[4](#f4)</sup> | -5 | -5 | ÂµA
 Speisestrom<sup name="a6">[6](#f6)</sup> | 3 | 3 | mA
 
 1. <b name="f1"></b>[^](#a1)typische Werte
@@ -61,7 +61,7 @@ Speisestrom<sup name="a6">[6](#f6)</sup> | 3 | 3 | mA
 3. <b name="f3"></b>[^](#a3)obere Grenze
 4. <b name="f4"></b>[^](#a4)pro Eingang
 5. <b name="f5"></b>[^](#a5)pro Ausgang
-6. <b name="f6"></b>[^](#a6)pro Gehäuse
+6. <b name="f6"></b>[^](#a6)pro GehÃ¤use
 7. <b name="f7"></b>[^](#a7)pro N-Anschluss
 
 ## Siehe auch
