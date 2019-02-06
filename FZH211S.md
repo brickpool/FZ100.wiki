@@ -11,7 +11,7 @@ Bei jedem Gatter wird der Ausgang _hochohmig_ sein (H-Pegel), wenn einer oder be
 
 Alle NAND-Gatter können unabhängig voneinander mit positiver Logik verwendet werden.
 
-Die Eingangsschwelle ist umschaltbar auf LSL-, TTL-, und CMOS-Pegel, in Abhängigkeit von der verwendeten Speisespannung. Die zulässige Spannung am Ausgang Q beträgt maximal 30V, der Strom maximal 150mA. Die zulässige Eingangsspannung beträgt 30V. Die Summe der Ausgangsströme pro Gehäuse darf bei **FZH211S*** 400mA und 350mA bei **FZH215S** nicht überschreiten. 
+Die Eingangsschwelle ist umschaltbar auf LSL-, TTL-, und CMOS-Pegel, in Abhängigkeit von der verwendeten Speisespannung. Die zulässige Spannung am Ausgang Q beträgt maximal 30V, der Strom maximal 150mA. Die zulässige Eingangsspannung beträgt 30V. Die Summe der Ausgangsströme pro Gehäuse darf bei **FZH211S** 400mA und 350mA bei **FZH215S** nicht überschreiten. 
 
 ## Anschlussbild, Ansicht von oben
 
