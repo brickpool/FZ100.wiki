@@ -1,8 +1,8 @@
 ## Typenübersicht Inverter-Gatter
 Typ | Funktion
 --- | ---
-FZH201/205 | 6 **Inverter** mit Strobeeingängen
-FZH261/265 | 2 **NAND-Gatter** mit je 2 Eingängen und 4 **Inverter**
+[FZH201/205](FZH201) | 6 **Inverter** mit Strobeeingängen
+[FZH261/265](FZH261) | 2 **NAND-Gatter** mit je 2 Eingängen und 4 **Inverter**
 
 ## Beschreibung
 
