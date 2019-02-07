@@ -1,7 +1,7 @@
 * [Home](Home)
 * Allgemeines
   * [Allgemeine Beschreibung](Allgemeine-Beschreibung)
-  * [Lizenzvereinbarung](http://github.com/brickpool/FZ100/blob/master/LICENSE.md)
+  * [Lizenzvereinbarung](http://github.com/brickpool/FZ100/blob/master/LICENSE)
 * Funktionen
   * [NAND](NAND)
   * [Inverter](Inverter)
