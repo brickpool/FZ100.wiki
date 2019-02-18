@@ -1,0 +1,16 @@
+## Typenübersicht ODER-Glieder
+Typ | Funktion
+--- | ---
+FZH151/155 | 2 **UND/ODER-Gatter**, davon 1 ODER-Gatter mit zusäzlichem Basisanschluss
+FZH291/295 | 4 **ODER-Gatter** mit je 2 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss
+
+## Beschreibung
+Bei einem ODER-Gatter nimmt der Ausgang immer dann den Wert _High_ an, wenn an mindestens einem der Eingänge _High_ vorhanden ist.
+
+## Funktionstabelle
+A | B | Q
+--- | --- | ---
+L | L | L
+L | H | H
+H | L | H
+H | H | H
