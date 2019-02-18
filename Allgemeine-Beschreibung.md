@@ -34,19 +34,29 @@ Die wesentlichen Eigenschaften der FZ 100 LSL-Serie sind:
 
 Durch die Verwendung eines aussen anschaltbaren Kondensator kann die dynamische Störsicherheit noch weiter gesteigert werden.
 
-Die integrierten Schaltungen der Serie FZ 100 von Siemens sind kompatibel mit der Serie FZ 100 von Valvo<sup name="a2">[2](#f2)</sup>, sowie der Serie MZ 100 von Tesla<sup name="a3">[3](#f3)</sup>
- und teilweise kompatibel mit Schaltungen von Teledyne<sup name="a4">[4](#f4)</sup> der Serie 300 sowie Ferranti<sup name="a5">[5](#f5)</sup> in UK.
+Die integrierten Schaltungen der Serie FZ 100 von [Siemens](http://de.wikipedia.org/wiki/Infineon#Geschichte) wurden über fast zwei Jahrzehnte produziert (ca. 1969<sup name="a2">[2](#f2)</sup> bis 1987<sup name="a3">[3](#f3)</sup>) und sind kompatibel mit der Serie FZ 100<sup name="a4">[4](#f4)</sup> (Reihe 30) von [Valvo](http://de.wikipedia.org/wiki/Valvo) sowie der Serie MZ 100<sup name="a5">[5](#f5)</sup> von [Tesla](http://www.tesla-ic.com).
+
+Weitere gebräuchliche Namen bzw. Marken digitaler integrierter Schaltkreisfamilien mit ähnlichen Kenndaten zur LSL-Schaltkreisfamilie lauten: DTLZ = Dioden-Transistor-Logik mit Zenerdioden (Zenerdioden-DTL-System), HLL = High Level Logic-Familie (Hochpegel-Logikfamilie), HTL = High Level Transistor Logic (Hochpegel-Transistorlogik), HNIL = High Noise Immunity Logic (Logik für hohe Störfestigkeit).
+
+Hiezu zählen die nur in Teilen kompatiblen integrierten Schalkreise von [Motorola](http://de.wikipedia.org/wiki/Freescale_Semiconductor) der Serie MC 660<sup name="a6">[6](#f6)</sup>, [ITT Semiconductor](https://de.wikipedia.org/wiki/Intermetall) der Serie 300<sup name="a7">[7](#f7)</sup>, [AEG-Telefunken](http://de.wikipedia.org/wiki/Telefunken_Semiconductors) der Serie FP 100<sup name="a8">[8](#f8)</sup>, [Texas Instruments](http://de.wikipedia.org/wiki/Texas_Instruments) der Serie SN 15300<sup name="a9">[9](#f9)</sup>, [Teledyne Semiconductor](http://en.wikipedia.org/wiki/Teledyne_Technologies#History) der Serie 300<sup name="a10">[10](#f10)</sup>, Serie H100/H200<sup name="a11">[11](#f11)</sup> der italienischen Elektronikfirma [SGS-ATES](https://en.wikipedia.org/wiki/STMicroelectronics#History) sowie die integrierten Schaltkreise<sup name="a12">[12](#f12)</sup> von [Ferranti](ttps://de.wikipedia.org/wiki/Ferranti).
 
 ## Literatur
-* W. Hille, O. Schneider, K. Großmann, K. Lensch: _Elektro-Fachkunde 2: Energietechnik_. Springer-Verlag. 2013. [ISBN 3322872092](https://books.google.de/books?id=M-x_BwAAQBAJ&lpg=PA276&dq=dtzl%20lsl&hl=de&pg=PA277#v=onepage&q&f=false)
-* Lorenz Borucki: _Digitaltechnik_. Springer-Verlag. 2013. [ISBN 3322918009](https://books.google.de/books?id=udWfBgAAQBAJ&lpg=PA91&dq=dtzl%20lsl&hl=de&pg=PA91#v=onepage&q&f=false)
+* W. Hille, O. Schneider, K. Großmann, K. Lensch: _Elektro-Fachkunde 2: Energietechnik_. Springer-Verlag. 1991. [ISBN 3322872092](https://books.google.de/books?id=M-x_BwAAQBAJ&lpg=PA276&dq=dtzl%20lsl&hl=de&pg=PA277#v=onepage&q&f=false)
+* Lorenz Borucki: _Digitaltechnik_. Springer-Verlag. 1989. [ISBN 3322918009](https://books.google.de/books?id=udWfBgAAQBAJ&lpg=PA91&dq=dtzl%20lsl&hl=de&pg=PA91#v=onepage&q&f=false)
 
 ## Weblinks
 * [Langsame störsichere Logik](https://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik) - (Wikipedia)
 
 ## Einzelnachweise
 1. <b name="f1"></b>[^](#a1)[Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS](https://www.mikrocontroller.net/attachment/60068/Digitale_Schaltungen_1974_75.pdf). Seite 384. Archiv der [Siemens AG](http://www.siemens.com/shi)
-2. <b name="f2"></b>[^](#a2)[Professionelle Integrierte Schaltungen, Mikroprozessoren](http://www.ceipsa.com/datasheet/FZH111.pdf). April 1983, Seite 52-53. Produktprogramm von Valvo
-3. <b name="f3"></b>[^](#a3)[Digital integrate circuits - DTL](http://www.tesla-ic.com/cat/digital/dtl/). Datenblätter von [TESLA Integrated Circuits](http://www.tesla-ic.com)
-4. <b name="f4"></b>[^](#a4)Ingo Sangmeister: [Vergleich der deutschen FZ100-Familie mit der 300er USA-Reihe](http://www.ic-ts-histo.de/fad/ics/lsl/lslvergl.htm). Abgerufen auf [ic-ts-histo.de](http://www.ic-ts-histo.de)
-5. <a name="f5"></a>[^](#a5)Gentlemansparks: [Looking for a functional datasheets of FZH291, FZH305, FZK101](http://control.com/thread/1026198445). Forumseintrag bei control.com
+2. <b name="f2"></b>[^](#a2)F. Gütter, [Bausteine der langsamen störsicheren Logik-Serie FZ 100 in integrierter Halbleitertechnik](https://books.google.de/books?hl=de&id=0nb2l5XUqAwC&dq=siemens+zeitschrift+1969&focus=searchwithinvolume&q=LSL). Siemens Zeitschrift, Band 43, Teil 1. 1969, Seite 21-24.
+3. <b name="f3"></b>[^](#a3)R. Knäpper, [LSL Logikbaustein FZH251](http://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik#/media/File:LSL_Logikbaustein_FZH251_IMGP5364.jpg). April 2003. Mediendatei Wikipedia
+4. <b name="f4"></b>[^](#a4)[Professionelle Integrierte Schaltungen, Mikroprozessoren](http://www.ceipsa.com/datasheet/FZH111.pdf). April 1983, Seite 52-53. Produktprogramm von Valvo
+5. <b name="f5"></b>[^](#a5)[Digital integrate circuits - DTL](http://www.tesla-ic.com/cat/digital/dtl/). Webseite von TESLA Integrated Circuits. Abgerufen am 18. Februar 2019.
+6. <b name="f6"></b>[^](#a6)_The Integrated Circuit Data Book_, [MHTL Integrated Circuits](https://archive.org/details/bitsavers_motoroladactronics03MHTL_2135309). Section 3. Motorola Semiconductor Products Inc. 1968.
+7. <b name="f7"></b>[^](#a7)[Product Catalog 1974](https://archive.org/details/bitsavers_ittdataBootorProductCatalog_54440015/page/n433), _High Noise Immunity Logic (Hi-Nil) IC_. ITT Semiconductors. 1974, Section 5, 1-56
+8. <b name="f8"></b>[^](#a8)_Integrierte Halbleiter-Schaltungen DTLZ System, FP-Familie_. AEG-Telefunken, Fachbereich Halbleiter. 1967
+9. <b name="f9"></b>[^](#a9)_1971 Integrated Circuit Catalog_, [High-Noise-Immunity Logic (HNIL) Summary](https://archive.org/details/bitsavers_tidataBookrcuits13_180953). Texas Instruments Inc. 1971, Section 13
+10. <b name="f10"></b>[^](#a10)Ingo Sangmeister: [Vergleich der deutschen FZ100-Familie mit der 300er USA-Reihe](http://www.ic-ts-histo.de/fad/ics/lsl/lslvergl.htm). Abgerufen auf [ic-ts-histo.de](http://www.ic-ts-histo.de)
+11. <a name="f11"></a>[^](#a11)[SGS-ATES Professional Semiconductors Databook 2 1975/76](http://www.tekkna.it/open2b/var/catalog/product/files/803.pdf). SGS-Ates Componenti elettronici S.p.A. Mai 1975, Seite 339-470
+12. <a name="f12"></a>[^](#a12)Gentlemansparks: [Looking for a functional datasheets of FZH291, FZH305, FZK101](http://control.com/thread/1026198445). Forumseintrag bei control.com

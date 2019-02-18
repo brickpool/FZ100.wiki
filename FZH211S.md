@@ -29,7 +29,7 @@ x | x | H
 ## Anwendung
 Treiber bis 30V/150 mA, Relaistreiber und Pegelwandler.
 
-Mit den Ausgängen sind [Wired-AND-Verknüpfungen](http://de.wikipedia.org/wiki/Wired-AND) möglich. Bei Wired-AND-Verknüpfung und N-Beschaltung müssen gleichgroße Kapazitäten Cn verwendet werden. Der gemeinsame Kollektorwiderstand Rk berechnet sich aus dem Spannungshub und den Eingangs- und Ausgangströmen nach folgender Formel:
+Mit den Ausgängen sind [Wired-AND-Verknüpfungen](http://de.wikipedia.org/wiki/Wired-AND) möglich. Bei Wired-AND-Verknüpfung und N-Beschaltung müssen gleichgroße Kapazitäten Cn (typische Werte für Cn > 20nF) verwendet werden. Der gemeinsame Kollektorwiderstand Rk berechnet sich aus dem Spannungshub und den Eingangs- und Ausgangströmen nach folgender Formel:
 
 `Rk = (Us - Uq) / (n * Iq + N * Ii)`
   
@@ -46,23 +46,22 @@ Kenndaten<sup name="a1">[1](#f1)</sup> | 5V | 12,15,24V | Einheit
 --- | --- | --- | ---
 Eingangslastfaktor | 1 | 1 | LE
 Ausganglastfaktor<sup name="a2">[2](#f2)</sup> | 10 | 10 | LE
-Signal-Laufzeit | ./. | 550 | ns
-Speisespannung<sup name="a2">[2](#f2)</sup>,<sup name="a3">[3](#f3)</sup>,<sup name="a6">[6](#f6)</sup> | 4-7 | 9-30 | V
+Signal-Laufzeit<sup name="a3">[3](#f3)</sup> | ./. | 550 | ns
+Speisespannung<sup name="a2">[2](#f2),</sup><sup name="a4">[4](#f4),</sup><sup name="a6">[6](#f6)</sup> | 4-7 | 9-30 | V
 H-Eingangsspannung<sup name="a2">[2](#f2)</sup> | 2 | 8 | V
-L-Eingangsspannung<sup name="a3">[3](#f3)</sup> | 0,8 | 6 | V
+L-Eingangsspannung<sup name="a4">[4](#f4)</sup> | 0,8 | 6 | V
 Statische Störsicherheit | 1 | 5 | V
 L-Ausgangsspannung | 0,7 | 1 | V
-H-Eingangsstrom<sup name="a3">[3](#f3),</sup><sup name="a4">[4](#f4)</sup> | 1 | 1 | µA
-L-Eingangsstrom<sup name="a4">[4](#f4)</sup> | -5 | -5 | µA
+H-Eingangsstrom<sup name="a4">[4](#f4),</sup><sup name="a5">[5](#f5)</sup> | 1 | 1 | µA
+L-Eingangsstrom<sup name="a5">[5](#f5)</sup> | -5 | -5 | µA
 Speisestrom<sup name="a6">[6](#f6)</sup> | 3 | 3 | mA
 
 1. <b name="f1"></b>[^](#a1)typische Werte
 2. <b name="f2"></b>[^](#a2)untere Grenze
-3. <b name="f3"></b>[^](#a3)obere Grenze
-4. <b name="f4"></b>[^](#a4)pro Eingang
-5. <b name="f5"></b>[^](#a5)pro Ausgang
+3. <b name="f3"></b>[^](#a3)mit Rc=760 und Cl=15pF
+4. <b name="f4"></b>[^](#a4)obere Grenze
+5. <b name="f5"></b>[^](#a5)pro Eingang
 6. <b name="f6"></b>[^](#a6)pro Gehäuse
-7. <b name="f7"></b>[^](#a7)pro N-Anschluss
 
 ## Siehe auch
 * [FZH211/215](FZH211)

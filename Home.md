@@ -10,7 +10,9 @@ Im Wiki finden Sie Informationen rund um die DTLZ-Bausteine der FZ 100 LSL-Serie
 
 Die Typen sind einerseits nach Seriennummer als auch nach Funktionen sortiert. Damit findet man schnell die gesuchte Information zum jeweiligen Schaltkreis. Die Kurzbeschreibungen enthalten grundsätzliche Kenndaten sowie eine kurze Beschreibung zur Beschaltung und zum Einsatzgebiet des jeweiligen Schaltkreises. Zur Überprüfung vorhandener Schaltungen sollte das Hersteller-Datenbuch bzw. die zugehörigen Datenblätter angeschaut werden, welche teilweise in Form eines externen Links bereit stehen.
 
-Die Gatterschaltungen, die im Ursprung diskret mit Dioden und Transistoren aufgebaut, dann in Dünn- und Dickschichttechnologie und hier mit der FZ 100 LSL-Serie zu einer monolithischen Schaltkreisfamilie weiterentwickelt wurde, sind heute bedeutungslos geworden. Trotzdem wünsche ich Allen viel Spaß beim Stöbern in der FZ 100 LSL-Serie.
+Die Gatterschaltungen, die im Ursprung diskret mit Dioden und Transistoren aufgebaut, dann in Dünn- und Dickschichttechnologie und hier mit der FZ 100 LSL-Serie zu einer monolithischen Schaltkreisfamilie weiterentwickelt wurde, sind heute bedeutungslos geworden. 
+
+Ich wünsche ich Allen viel Spaß beim Stöbern in der FZ 100 LSL-Serie.
 
 ## Hinweis für die Beiträge
 Bitte beachten Sie den Haftungsausschluss und den Hinweis an Rechteinhaber:
@@ -19,3 +21,6 @@ Bitte beachten Sie den Haftungsausschluss und den Hinweis an Rechteinhaber:
 
 ## Siehe auch
 * [Allgemeine Beschreibung](Allgemeine-Beschreibung)
+
+## Einzelnachweise
+1. <b name="f1"></b>[^](#a1)[Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS](https://www.mikrocontroller.net/attachment/60068/Digitale_Schaltungen_1974_75.pdf). Seite 384. Archiv der [Siemens AG](http://www.siemens.com/shi)
