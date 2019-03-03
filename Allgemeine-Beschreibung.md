@@ -43,6 +43,7 @@ Hiezu zählen die nur in Teilen kompatiblen integrierten Schalkreise von [Motoro
 ## Literatur
 * W. Hille, O. Schneider, K. Großmann, K. Lensch: _Elektro-Fachkunde 2: Energietechnik_. Springer-Verlag. 1991. [ISBN 3322872092](https://books.google.de/books?id=M-x_BwAAQBAJ&lpg=PA276&dq=dtzl%20lsl&hl=de&pg=PA277#v=onepage&q&f=false)
 * Lorenz Borucki: _Digitaltechnik_. Springer-Verlag. 1989. [ISBN 3322918009](https://books.google.de/books?id=udWfBgAAQBAJ&lpg=PA91&dq=dtzl%20lsl&hl=de&pg=PA91#v=onepage&q&f=false)
+* Pro Electron Datenbuch. Halbleiter / Semiconductors / Semiconducteurs. - Ausgabe 4 - 1975/1976. Franzis Verlag GmbH. 1975. ISBN 3772359426
 
 ## Weblinks
 * [Langsame störsichere Logik](https://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik) - (Wikipedia)

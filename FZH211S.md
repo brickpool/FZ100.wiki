@@ -15,7 +15,7 @@ Die Eingangsschwelle ist umschaltbar auf LSL-, TTL-, und CMOS-Pegel, in Abhängi
 
 ## Anschlussbild, Ansicht von oben
 
-[[images/FZH111.png]]
+[[images/632.png]]
 
 ## Schaltfunktion
 `Q = /(A^B)`
@@ -67,4 +67,4 @@ Speisestrom<sup name="a6">[6](#f6)</sup> | 3 | 3 | mA
 * [FZH211/215](FZH211)
 
 ## Weblinks
-* [Datenblatt als PDF](http://radio-hobby.org/uploads/datasheet/11/fzh2/fzh211s.pdf)
+* [Datenblatt als PDF](http://pdf.datasheetcatalog.com/datasheets/120/493248_DS.pdf)
