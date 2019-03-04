@@ -7,11 +7,11 @@ FZH181/185 | 4 **Pegelwandler TTL-LSL**
 
 ## Beschreibung
 
-Die Erfahrung hat gezeigt, dass integrierte Digitalschaltungen für den Einsatz in der industriellen Automatisierung und Elektronik (unter anderem auch zur Anschaltung bstimmter Peripheriegeräte) ein ausreichendes Maß an Störspannungssicherheit bzw. Robustheit gegen elektromagnetische Einflüsse aufweisen müssen, denn in der Mehrzahl der Anwendungen arbeiten Sie in der Nähe von schweren Maschinen oder Geräten, die gleichzeitig als Störquelle angesehen werden können.
+In der Mehrzahl der Anwendungen arbeiten Steuergeräte in der Nähe von schweren Maschinen oder Geräten, die gleichzeitig als Störquelle angesehen werden können. Unter anderem in Hybridausführung, die so aufgebaut sind, dass Sie an Ein- und Ausgängen aus LSL-Bausteinen und für die (interne) Schaltunglogik aus TTL-Bauteilen oder einem Mikrocontroller bestehen.
 
-Eine weitere Anforderung ist, dass der digitale Schaltungsteil an Komponenten mit höherer Leistungsanforderung (wie Relais, Anzeigelampen usw.) so einfach wie möglich anggeschaltet werden sollen. Zudem existieren Hybridausführungen, die so aufgebaut sind, dass Sie an Ein- und Ausgängen aus LSL- und für die (interne) Schaltunglogik z.B. aus TTL-Bauteilen bestehen.
+Eine zusätzliche Anforderung hierbei ist, dass der digitale Schaltungsteil so einfach wie möglich an Komponenten mit höherer Leistungsanforderung anggeschaltet werden kann.
 
-Die LSL-Serie FZ 100 besitzt für _kritische_ Anwendungen spezielle integrierte Schaltkreise (sogenante Interfaceschaltungen), die die notwendigen (Pegel-)Anpassung zwischen dem den LSL-Elementen und den internen Schaltelementen (z.B. zu TTL-Gattern) vornehmen, sowie gesonderte Treiberstufen zur direkten Anschaltung der Peripherie aufweisen können.
+Die LSL-Serie FZ 100 besitzt hierfür spezielle integrierte Schaltkreise (sogenante Interfaceschaltungen), die die notwendigen (Pegel-)Anpassung zwischen dem den LSL-Elementen und internen 5V-Schaltelementen (z.B. TTL-Gattern) vornehmen, sowie gesonderte Treiberstufen zur direkten Anschaltung der Peripherie (z.B. Relais, Anzeigelampen usw.).
 
 ## Literatur
 * A. Shah., Saglini, Weber: _Integrierte Schaltungen in Digitalen Systemen - Band 2: Speicher, Rechenschaltungen und Verdrahtungsprobleme_. Springer-Verlag. 1977. [ISBN 9783034857420](https://books.google.de/books?id=LDmoBgAAQBAJ&lpg=PA334&dq=978-3-0348-5742-0&hl=de&pg=PA340#v=onepage&q&f=false)

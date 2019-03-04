@@ -34,7 +34,7 @@ Die wesentlichen Eigenschaften der FZ 100 LSL-Serie sind:
 
 Durch die Verwendung eines aussen anschaltbaren Kondensator kann die dynamische Störsicherheit noch weiter gesteigert werden.
 
-Die integrierten Schaltungen der Serie FZ 100 von [Siemens](http://de.wikipedia.org/wiki/Infineon#Geschichte) wurden über fast zwei Jahrzehnte produziert (ca. 1969<sup name="a2">[2](#f2)</sup> bis 1987<sup name="a3">[3](#f3)</sup>) und sind kompatibel mit der Serie FZ 100<sup name="a4">[4](#f4)</sup> (Reihe 30) von [Valvo](http://de.wikipedia.org/wiki/Valvo) sowie der Serie MZ 100<sup name="a5">[5](#f5)</sup> von [Tesla](http://www.tesla-ic.com).
+Die integrierten Schaltungen der Serie FZ 100 von [Siemens](http://de.wikipedia.org/wiki/Infineon#Geschichte) wurden über fast zwei Jahrzehnte produziert (ca. 1964<sup name="a2">[2](#f2)</sup> bis 1987<sup name="a3">[3](#f3)</sup>) und sind kompatibel mit der Serie FZ 100<sup name="a4">[4](#f4)</sup> (Reihe 30) von [Valvo](http://de.wikipedia.org/wiki/Valvo) sowie der Serie MZ 100<sup name="a5">[5](#f5)</sup> von [Tesla](http://www.tesla-ic.com).
 
 Weitere gebräuchliche Namen bzw. Marken digitaler integrierter Schaltkreisfamilien mit ähnlichen Kenndaten zur LSL-Schaltkreisfamilie lauten: DTLZ = Dioden-Transistor-Logik mit Zenerdioden (Zenerdioden-DTL-System), HLL = High Level Logic-Familie (Hochpegel-Logikfamilie), HTL = High Level Transistor Logic (Hochpegel-Transistorlogik), HNIL = High Noise Immunity Logic (Logik für hohe Störfestigkeit).
 
@@ -42,7 +42,8 @@ Hiezu zählen die nur in Teilen kompatiblen integrierten Schalkreise von [Motoro
 
 ## Literatur
 * W. Hille, O. Schneider, K. Großmann, K. Lensch: _Elektro-Fachkunde 2: Energietechnik_. Springer-Verlag. 1991. [ISBN 3322872092](https://books.google.de/books?id=M-x_BwAAQBAJ&lpg=PA276&dq=dtzl%20lsl&hl=de&pg=PA277#v=onepage&q&f=false)
-* Lorenz Borucki: _Digitaltechnik_. Springer-Verlag. 1989. [ISBN 3322918009](https://books.google.de/books?id=udWfBgAAQBAJ&lpg=PA91&dq=dtzl%20lsl&hl=de&pg=PA91#v=onepage&q&f=false)
+* L. Borucki: _Digitaltechnik_. Springer-Verlag. 1989. [ISBN 3322918009](https://books.google.de/books?id=udWfBgAAQBAJ&lpg=PA91&dq=dtzl%20lsl&hl=de&pg=PA91#v=onepage&q&f=false)
+* F. Gütter, [Bausteine der langsamen störsicheren Logik-Serie FZ 100 in integrierter Halbleitertechnik](https://books.google.de/books?hl=de&id=0nb2l5XUqAwC&dq=siemens+zeitschrift+1969&focus=searchwithinvolume&q=LSL). Siemens Zeitschrift, Band 43, Teil 1. 1969, Seite 21-24.
 * Pro Electron Datenbuch. Halbleiter / Semiconductors / Semiconducteurs. - Ausgabe 4 - 1975/1976. Franzis Verlag GmbH. 1975. ISBN 3772359426
 
 ## Weblinks
@@ -50,7 +51,7 @@ Hiezu zählen die nur in Teilen kompatiblen integrierten Schalkreise von [Motoro
 
 ## Einzelnachweise
 1. <b name="f1"></b>[^](#a1)[Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS](https://www.mikrocontroller.net/attachment/60068/Digitale_Schaltungen_1974_75.pdf). Seite 384. Archiv der [Siemens AG](http://www.siemens.com/shi)
-2. <b name="f2"></b>[^](#a2)F. Gütter, [Bausteine der langsamen störsicheren Logik-Serie FZ 100 in integrierter Halbleitertechnik](https://books.google.de/books?hl=de&id=0nb2l5XUqAwC&dq=siemens+zeitschrift+1969&focus=searchwithinvolume&q=LSL). Siemens Zeitschrift, Band 43, Teil 1. 1969, Seite 21-24.
+2. <b name="f2"></b>[^](#a2)R. Hahn, _SIMATIC - Erfolg mit System: Vom Transistor zur Totally Integrated Automation_. Publicis MCD Verlag. April 2001, [ISBN 3895781150](https://books.google.de/books?id=WmnqMTNC25wC&lpg=PP1&hl=de&pg=PA71#v=onepage&q&f=false) Seite 71.
 3. <b name="f3"></b>[^](#a3)R. Knäpper, [LSL Logikbaustein FZH251](http://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik#/media/File:LSL_Logikbaustein_FZH251_IMGP5364.jpg). April 2003. Mediendatei Wikipedia
 4. <b name="f4"></b>[^](#a4)[Professionelle Integrierte Schaltungen, Mikroprozessoren](http://www.ceipsa.com/datasheet/FZH111.pdf). April 1983, Seite 52-53. Produktprogramm von Valvo
 5. <b name="f5"></b>[^](#a5)[Digital integrate circuits - DTL](http://www.tesla-ic.com/cat/digital/dtl/). Webseite von TESLA Integrated Circuits. Abgerufen am 18. Februar 2019.
