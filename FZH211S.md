@@ -18,7 +18,7 @@ Die Eingangsschwelle ist umschaltbar auf LSL-, TTL-, und CMOS-Pegel, in Abhängi
 [[images/632.png]]
 
 ## Schaltfunktion
-`Q = /(A^B)`
+`Q = /(A ^ B)`
 
 ## Funktionstabelle
 A | B | Q
@@ -34,37 +34,40 @@ Mit den Ausgängen sind [Wired-AND-Verknüpfungen](http://de.wikipedia.org/wiki/
 `Rk = (Us - Uq) / (n * Iq + N * Ii)`
   
 Wobei:
-* Us = Versorgungsspannung
+* Us = Versorgungsspannung von Rk
 * Uq = Ausgangsspannung
 * Iq = Ausgangsstrom
 * Ii = Eingangsstrom
-* n = Anzahl der AND-Verknüpfungen (für Low: n = 1 und Iq = 150mA)
+* n = Anzahl der AND-Verknüpfungen
 * N = Anzahl der angeschlossenen Eingänge
 
 ## Technische Daten
 Kenndaten<sup name="a1">[1](#f1)</sup> | 5V | 12,15,24V | Einheit
 --- | --- | --- | ---
+Speisespannung<sup name="a2">[2](#f2),</sup><sup name="a3">[3](#f3),</sup><sup name="a4">[4](#f4)</sup> | 4..7 | 9..30 | V
 Eingangslastfaktor | 1 | 1 | LE
 Ausganglastfaktor<sup name="a2">[2](#f2)</sup> | 10 | 10 | LE
-Signal-Laufzeit<sup name="a3">[3](#f3)</sup> | ./. | 550 | ns
-Speisespannung<sup name="a2">[2](#f2),</sup><sup name="a4">[4](#f4),</sup><sup name="a6">[6](#f6)</sup> | 4-7 | 9-30 | V
 H-Eingangsspannung<sup name="a2">[2](#f2)</sup> | 2 | 8 | V
-L-Eingangsspannung<sup name="a4">[4](#f4)</sup> | 0,8 | 6 | V
+L-Eingangsspannung<sup name="a3">[3](#f3)</sup> | 0,8 | 6 | V
 Statische Störsicherheit | 1 | 5 | V
 L-Ausgangsspannung | 0,7 | 1 | V
-H-Eingangsstrom<sup name="a4">[4](#f4),</sup><sup name="a5">[5](#f5)</sup> | 1 | 1 | µA
+H-Eingangsstrom<sup name="a3">[3](#f3),</sup><sup name="a5">[5](#f5)</sup> | 1 | 1 | µA
 L-Eingangsstrom<sup name="a5">[5](#f5)</sup> | -5 | -5 | µA
-Speisestrom<sup name="a6">[6](#f6)</sup> | 3 | 3 | mA
+H-Ausgangssstrom<sup name="a3">[3](#f3)</sup> | 50 | 50 | µA
+Speisestrom<sup name="a4">[4](#f4)</sup> | 3 | 3 | mA
+R-Signal-Laufzeit<sup name="a6">[6](#f6)</sup> | ./. | 550 | ns
+F-Signal-Laufzeit<sup name="a6">[6](#f6)</sup> | ./. | 200 | ns
 
 1. <b name="f1"></b>[^](#a1)typische Werte
 2. <b name="f2"></b>[^](#a2)untere Grenze
-3. <b name="f3"></b>[^](#a3)mit Rc=760 und Cl=15pF
-4. <b name="f4"></b>[^](#a4)obere Grenze
+3. <b name="f3"></b>[^](#a3)obere Grenze
+4. <b name="f4"></b>[^](#a4)pro Gehäuse
 5. <b name="f5"></b>[^](#a5)pro Eingang
-6. <b name="f6"></b>[^](#a6)pro Gehäuse
+6. <b name="f3"></b>[^](#a3)Prüfschaltung 3
 
 ## Siehe auch
-* [FZH211/215](FZH211)
+* [FZH161/165](FZH161)
+* [FZH181/185](FZH181)
 
 ## Weblinks
 * [Datenblatt als PDF](http://pdf.datasheetcatalog.com/datasheets/120/493248_DS.pdf)

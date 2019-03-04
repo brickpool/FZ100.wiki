@@ -26,11 +26,11 @@ Die Schaltungen der FZ 100 LSL-Serie sind für mehrere Bereiche der im Betrieb z
 Die wesentlichen Eigenschaften der FZ 100 LSL-Serie sind:
 
 - breiter Einsatzbereich Speisespannung: 11,4V bis 17V (maximal 20V)
-- großer Störspannungsabstand: für Low 5V und für High 8V
+- großer Störspannungsabstand: für _Low_ 5V und für _High_ 5..8V bei 12..15V Speisespannung
 - geringe mittlere Leistungsaufnahme: typische 27mW pro Gatter
 - Übertragungsverzögerungszeit: typisch 175ns (167ns @ 15V)
 - Taktfrequenz bei Flipflops: typisch 500 khz
-- geringer Eingangsstrom: bei Low < 1µA und bei High < 1,8 mA
+- geringer Eingangsstrom: bei _Low_ < 1µA und bei _High_ < 1,8 mA
 
 Durch die Verwendung eines aussen anschaltbaren Kondensator kann die dynamische Störsicherheit noch weiter gesteigert werden.
 
@@ -38,7 +38,7 @@ Die integrierten Schaltungen der Serie FZ 100 von [Siemens](http://de.wikipedia.
 
 Weitere gebräuchliche Namen bzw. Marken digitaler integrierter Schaltkreisfamilien mit ähnlichen Kenndaten zur LSL-Schaltkreisfamilie lauten: DTLZ = Dioden-Transistor-Logik mit Zenerdioden (Zenerdioden-DTL-System), HLL = High Level Logic-Familie (Hochpegel-Logikfamilie), HTL = High Level Transistor Logic (Hochpegel-Transistorlogik), HNIL = High Noise Immunity Logic (Logik für hohe Störfestigkeit).
 
-Hiezu zählen die nur in Teilen kompatiblen integrierten Schalkreise von [Motorola](http://de.wikipedia.org/wiki/Freescale_Semiconductor) der Serie MC 660<sup name="a6">[6](#f6)</sup>, [ITT Semiconductor](https://de.wikipedia.org/wiki/Intermetall) der Serie 300<sup name="a7">[7](#f7)</sup>, [AEG-Telefunken](http://de.wikipedia.org/wiki/Telefunken_Semiconductors) der Serie FP 100<sup name="a8">[8](#f8)</sup>, [Texas Instruments](http://de.wikipedia.org/wiki/Texas_Instruments) der Serie SN 15300<sup name="a9">[9](#f9)</sup>, [Teledyne Semiconductor](http://en.wikipedia.org/wiki/Teledyne_Technologies#History) der Serie 300<sup name="a10">[10](#f10)</sup>, Serie H100/H200<sup name="a11">[11](#f11)</sup> der italienischen Elektronikfirma [SGS-ATES](https://en.wikipedia.org/wiki/STMicroelectronics#History) sowie die integrierten Schaltkreise<sup name="a12">[12](#f12)</sup> von [Ferranti](ttps://de.wikipedia.org/wiki/Ferranti).
+Hiezu zählen die nur in Teilen kompatiblen integrierten Schaltkreise von [Motorola](http://de.wikipedia.org/wiki/Freescale_Semiconductor) der Serie MC 660<sup name="a6">[6](#f6)</sup>, [ITT Semiconductor](https://de.wikipedia.org/wiki/Intermetall) der Serie 300<sup name="a7">[7](#f7)</sup>, [AEG-Telefunken](http://de.wikipedia.org/wiki/Telefunken_Semiconductors) der Serie FP 100<sup name="a8">[8](#f8)</sup>, [Texas Instruments](http://de.wikipedia.org/wiki/Texas_Instruments) der Serie SN 15300<sup name="a9">[9](#f9)</sup>, [Teledyne Semiconductor](http://en.wikipedia.org/wiki/Teledyne_Technologies#History) der Serie 300<sup name="a10">[10](#f10)</sup>, Serie H100/H200<sup name="a11">[11](#f11)</sup> der italienischen Elektronikfirma [SGS-ATES](https://en.wikipedia.org/wiki/STMicroelectronics#History) sowie die integrierten Schaltkreise<sup name="a12">[12](#f12)</sup> von [Ferranti](ttps://de.wikipedia.org/wiki/Ferranti).
 
 ## Literatur
 * W. Hille, O. Schneider, K. Großmann, K. Lensch: _Elektro-Fachkunde 2: Energietechnik_. Springer-Verlag. 1991. [ISBN 3322872092](https://books.google.de/books?id=M-x_BwAAQBAJ&lpg=PA276&dq=dtzl%20lsl&hl=de&pg=PA277#v=onepage&q&f=false)
