@@ -1,6 +1,7 @@
 * [Home](Home)
 * Allgemeines
   * [Allgemeine Beschreibung](Allgemeine-Beschreibung)
+  * [Signallaufzeit](Signallaufzeit)
   * [Lizenzvereinbarung](http://github.com/brickpool/FZ100/blob/master/LICENSE)
 * Funktionen
   * [Exklusiv-ODER](Exklusiv-ODER)
