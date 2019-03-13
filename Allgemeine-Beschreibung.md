@@ -1,14 +1,15 @@
 Die FZ 100 LSL-Serie ist eine umfangreiche Familie digitaler integrierter Schaltungen in DTLZ-(Diode-Transistor-Logik mit Z-Diode)-Technik. Sie umfasst unter anderem Logikgatter, Pegelumsetzer, Flipflops als auch monostabile Kippstufen.
 
-Die Grundschaltungen dieser Serie wurden in Hinblick auf optimale Störsicherheit, Leistungsaufnahme bei langsamer Arbeitsgeschwindigkeit für die monolitische intergrierte Halbleitertechnik entwickelt. Die Grundschaltung eines Gatters besteht aus der Hintereinanderschaltung eines Diodengatters (UND-Schaltung) und eines Inverters. Das LSL-Gatter realisiert also die logische Verknüpfung NAND. Das folgende Bild zeigt die Grundschaltung eines LSL-Gatters<sup name="a1">[1](#f1)</sup>.
+Die Grundschaltungen dieser Serie wurden in Hinblick auf optimale Störsicherheit, Leistungsaufnahme bei langsamer Arbeitsgeschwindigkeit für die monolitische intergrierte Halbleitertechnik entwickelt. Die Grundschaltung eines Gatters besteht aus der Hintereinanderschaltung eines Diodengatters (UND-Schaltung) und eines Inverters. Das LSL-Gatter realisiert also die logische Verknüpfung **NAND**. Das folgende Bild zeigt die Grundschaltung eines LSL-Gatters<sup name="a1">[1](#f1)</sup>.
 
 [[images/Grundschaltung.png]]
+>Quelle: Siemens Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS
 
-Die Z-Diode dient zur Verschiebung des Pegels am Ausgang des Diodengatters und bewirkt, dass die Inverterstufe bei Anlegen des L-Potenzials (Low) an mindestens einem Eingang des Diodengatters mit Sicherheit gesperrt ist. Steuert man alle Eingänge, A ... B im Bild, mit dem H-Potenzial (High) an, dann sind die zugehörigen Gatterdioden gesperrt. Offene Eingänge entsprechen funktionsmäßig solchen, die an High liegen. Die Inverterstufe wird über den 10k Widerstand, die Z-Diode und zwei hintereinander geschalteten Transistoren (Multi-Emitter) durchgesteuert, die zusammen die Eingangsbelastbarkeit (Fan-In) erhöhen.
+Die Z-Diode dient zur Verschiebung des Pegels am Ausgang des Diodengatters und bewirkt, dass die Inverterstufe bei Anlegen des L-Potenzials (_Low_) an mindestens einem Eingang des Diodengatters mit Sicherheit gesperrt ist. Steuert man alle Eingänge, A ... B im Bild, mit dem H-Potenzial (_High_) an, dann sind die zugehörigen Gatterdioden gesperrt. Offene Eingänge entsprechen funktionsmäßig solchen, die an _High_ liegen. Die Inverterstufe wird über den 10k Widerstand, die Z-Diode und zwei hintereinander geschalteten Transistoren (Multi-Emitter) durchgesteuert, die zusammen die Eingangsbelastbarkeit ([Fan-In](http://de.wikipedia.org/wiki/Fan-Out#Fan-In)) erhöhen.
 
-Die Eingangsschwelle wird durch die Summe der Schwellspannungen von zwei SI-PN-Übergangen des Diodengatters, der Z-Diode und den zwei SI-PN-Übergängen der Multi-Emitter-Transistoren gebildet. Zur Erhöhung der Ausgangsbelastbarkeit (Fan-Out) ist am Ausgang eine Gegentaktendstufe vorgesehen. Der Ausgangspegel im L-Zustand entspricht der Summe der Sättigungsspannung eines übersteuerten Transistoren und eines SI-PN-Überganges. Der Ausgangspegel im H-Zustand wird durch den 390 Ohm Widerstand im Kollektorkreis und die Sättigungsspannung des Transistors vom Emitterfolger der Gegentakt-Endstufe bestimmt. 
+Die Eingangsschwelle wird durch die Summe der Schwellspannungen von zwei SI-PN-Übergangen des Diodengatters, der Z-Diode und den zwei SI-PN-Übergängen der Multi-Emitter-Transistoren gebildet. Zur Erhöhung der Ausgangsbelastbarkeit ([Fan-Out](http://de.wikipedia.org/wiki/Fan-Out)) ist am Ausgang eine [Gegentaktendstufe](http://de.wikipedia.org/wiki/Gegentaktendstufe#Quasi-Komplementärendstufe) vorgesehen. Der Ausgangspegel im L-Zustand entspricht der Summe der Sättigungsspannung eines übersteuerten Transistoren und eines SI-PN-Überganges. Der Ausgangspegel im H-Zustand wird durch den 390 Ohm Widerstand im Kollektorkreis und die Sättigungsspannung des Transistors vom [Emitterfolger](http://de.wikipedia.org/wiki/Transistorgrundschaltungen#Kollektorschaltung_(Emitterfolger)) der Gegentaktendstufe bestimmt. 
 
-Sämtliche Schaltungen der FZ 100 LSL-Serie wurden im Kunststoff-Steckgehäuse nach DIN 41866 geliefert:
+Sämtliche Schaltungen der FZ 100 LSL-Serie wurden im Kunststoff-Steckgehäuse nach [DIN 41866](http://de.wikipedia.org/wiki/Dual_in-line_package) geliefert:
 
 - Kunststoff-Steckgehäuse, 20 A 8, 8 Anschlüsse, DIP
 - Kunststoff-Steckgehäuse, 20 A 14, 14 Anschlüsse, DIP
@@ -21,7 +22,7 @@ Die Schaltungen der FZ 100 LSL-Serie sind für mehrere Bereiche der im Betrieb z
 
 - Standard Tu = 0 ... +70°C (Kennzeichnung 1 bzw. B)
 - Erweitert Tu = -25 ... +85°C (Kennzeichnung 5 bzw. E)
-- Miltär Tu = -55 ... +125°C (Kennzeichnung 2 bzw. C)
+- Militär Tu = -55 ... +125°C (Kennzeichnung 2 bzw. C)
 
 Die wesentlichen Eigenschaften der FZ 100 LSL-Serie sind:
 
