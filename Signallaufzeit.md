@@ -4,6 +4,7 @@ Die mittlere Signallaufzeit bzw. [Gatterlaufzeit](http://de.wikipedia.org/wiki/G
 Ändert sich der logische Pegel am Eingang eines digitalen Gatters, dann wird die Änderung erst nach einer gewissen Zeitverzögerung am Ausgang sichtbar. Typischerweise ist die Steilheit der [Ausgangsflanke](http://de.wikipedia.org/wiki/Signalflanke) nicht vergleichtbar mit der vom Eingang. Ursache hierfür ist der kombinierte Effekt der [Eigenkapazitäten](http://de.wikipedia.org/wiki/Millereffekt) `Ct` der internen Schaltungskomponenten und der externen Beschaltung am Ausgang. Die Definition der Gatterlaufzeit soll Anhand der folgenden Abbildung beschreiben werden:
 
 [[images/Gatterlaufzeit.png]]
+>Abb. 1 - Diagramm zur Signallaufzeit
 
 Die Abbildung zeigt die beiden Zeiten `tpdl` und `tpdh`, wobei typischerweise `tpdh > tpdl` ist. Die beiden Zeitwerte werden durch Referenzpunkte definiert, welche in der Abbildung den Spannungwert `Uref` besitzen. Für die Eingangsspannung liegt der Spannungswert für den Referenzpunkt bei 6V, was der mittleren Spannung der beiden Grenzwerte für die Eingangsspannung (`Uil(max) = 4,5V` und `Uih(min) = 7,5V`) der FZ 100 LSL-Serie entspricht. Für die Ausgangsspannung wird eine von der verwendeten Speisespannung (`Us = 12V` oder `Us = 15V`) abhängige Referenzspannung (`Us(12V) = 6V ` bzw. `Us(15V) = 7,5V`) verwendet.
 

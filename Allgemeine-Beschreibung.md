@@ -48,18 +48,18 @@ Hiezu zählen die nur in Teilen kompatiblen integrierten Schaltkreise von [Motor
 * Pro Electron Datenbuch. Halbleiter / Semiconductors / Semiconducteurs. - Ausgabe 4 - 1975/1976. Franzis Verlag GmbH. 1975. ISBN 3772359426
 
 ## Weblinks
-* [Langsame störsichere Logik](https://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik) - (Wikipedia)
+* [Langsame störsichere Logik](https://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik) - Wikipedia
 
 ## Einzelnachweise
-1. <b name="f1"></b>[^](#a1)[Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS](https://www.mikrocontroller.net/attachment/60068/Digitale_Schaltungen_1974_75.pdf). Seite 384. Archiv der [Siemens AG](http://www.siemens.com/shi)
+1. <b name="f1"></b>[^](#a1)[Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS](https://www.mikrocontroller.net/attachment/60068/Digitale_Schaltungen_1974_75.pdf). Seite 384. Archiv der [Siemens AG](http://www.siemens.com/shi).
 2. <b name="f2"></b>[^](#a2)R. Hahn, _SIMATIC - Erfolg mit System: Vom Transistor zur Totally Integrated Automation_. Publicis MCD Verlag. April 2001, [ISBN 3895781150](https://books.google.de/books?id=WmnqMTNC25wC&lpg=PP1&hl=de&pg=PA71#v=onepage&q&f=false) Seite 71.
-3. <b name="f3"></b>[^](#a3)R. Knäpper, [LSL Logikbaustein FZH251](http://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik#/media/File:LSL_Logikbaustein_FZH251_IMGP5364.jpg). April 2003. Mediendatei Wikipedia
-4. <b name="f4"></b>[^](#a4)[Professionelle Integrierte Schaltungen, Mikroprozessoren](http://www.ceipsa.com/datasheet/FZH111.pdf). April 1983, Seite 52-53. Produktprogramm von Valvo
+3. <b name="f3"></b>[^](#a3)R. Knäpper, [LSL Logikbaustein FZH251](http://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik#/media/File:LSL_Logikbaustein_FZH251_IMGP5364.jpg). April 2003. Mediendatei Wikipedia.
+4. <b name="f4"></b>[^](#a4)[Professionelle Integrierte Schaltungen, Mikroprozessoren](http://www.ceipsa.com/datasheet/FZH111.pdf). April 1983, Seite 52-53. Produktprogramm von Valvo.
 5. <b name="f5"></b>[^](#a5)[Digital integrate circuits - DTL](http://www.tesla-ic.com/cat/digital/dtl/). Webseite von TESLA Integrated Circuits. Abgerufen am 18. Februar 2019.
 6. <b name="f6"></b>[^](#a6)_The Integrated Circuit Data Book_, [MHTL Integrated Circuits](https://archive.org/details/bitsavers_motoroladactronics03MHTL_2135309). Section 3. Motorola Semiconductor Products Inc. 1968.
-7. <b name="f7"></b>[^](#a7)[Product Catalog 1974](https://archive.org/details/bitsavers_ittdataBootorProductCatalog_54440015/page/n433), _High Noise Immunity Logic (Hi-Nil) IC_. ITT Semiconductors. 1974, Section 5, 1-56
+7. <b name="f7"></b>[^](#a7)[Product Catalog 1974](https://archive.org/details/bitsavers_ittdataBootorProductCatalog_54440015/page/n433), _High Noise Immunity Logic (Hi-Nil) IC_. ITT Semiconductors. 1974, Section 5, 1-56.
 8. <b name="f8"></b>[^](#a8)_Integrierte Halbleiter-Schaltungen DTLZ System, FP-Familie_. AEG-Telefunken, Fachbereich Halbleiter. 1967
-9. <b name="f9"></b>[^](#a9)_1971 Integrated Circuit Catalog_, [High-Noise-Immunity Logic (HNIL) Summary](https://archive.org/details/bitsavers_tidataBookrcuits13_180953). Texas Instruments Inc. 1971, Section 13
-10. <b name="f10"></b>[^](#a10)Ingo Sangmeister: [Vergleich der deutschen FZ100-Familie mit der 300er USA-Reihe](http://www.ic-ts-histo.de/fad/ics/lsl/lslvergl.htm). Abgerufen auf [ic-ts-histo.de](http://www.ic-ts-histo.de)
-11. <a name="f11"></a>[^](#a11)[SGS-ATES Professional Semiconductors Databook 2 1975/76](http://www.tekkna.it/open2b/var/catalog/product/files/803.pdf). SGS-Ates Componenti elettronici S.p.A. Mai 1975, Seite 339-470
+9. <b name="f9"></b>[^](#a9)_1971 Integrated Circuit Catalog_, [High-Noise-Immunity Logic (HNIL) Summary](https://archive.org/details/bitsavers_tidataBookrcuits13_180953). Texas Instruments Inc. 1971, Section 13.
+10. <b name="f10"></b>[^](#a10)Ingo Sangmeister: [Vergleich der deutschen FZ100-Familie mit der 300er USA-Reihe](http://www.ic-ts-histo.de/fad/ics/lsl/lslvergl.htm). Abgerufen auf [ic-ts-histo.de](http://www.ic-ts-histo.de).
+11. <a name="f11"></a>[^](#a11)[SGS-ATES Professional Semiconductors Databook 2. 1975/76](http://www.tekkna.it/open2b/var/catalog/product/files/803.pdf). SGS-Ates Componenti elettronici S.p.A. Mai 1975, Seite 339-470
 12. <a name="f12"></a>[^](#a12)Gentlemansparks: [Looking for a functional datasheets of FZH291, FZH305, FZK101](http://control.com/thread/1026198445). Forumseintrag bei control.com
