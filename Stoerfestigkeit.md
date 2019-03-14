@@ -1,0 +1,44 @@
+Störspannungen, die zur Fehlfunktion führen könnten, werden hauptsächlich kapazitiv in das Gatter eingekoppelt und zwar überwiegend eingangsseitig Aufgrund parallel verlaufender Drähte. Diese Störsignale liegen als Impuls in Form eines exponentiell abnehmenden Signalverlauf vor, der mittels der Zeitkonstante `Tau = Ck*Rk` beschrieben werden, wobei `Ck` den kapazitiven und `Rk` der ohmschen Wert des gestörten Eingangskreises beschreibt<sup name="a1">[1](#f1)</sup>.
+
+In der Praxis ist es schwierig, das beschriebene _typische_ Störungsmuster bereitzustellen, sodass Messungen mit Rechteckimpulsen durchgeführt werden. Alle in den Datenbüchern angegebene Daten zum Störabstand (dynamisch wie statisch) beziehen sich daher ausschließlich Prüfschaltungen, welche eingangsseitig ein Rechtecksignal verwenden.
+
+## Statischer Störabstand
+Der statische Störabstand charakterisiert die Störfestigkeit von Störimpulsen, deren Einwirkdauer größer als die Schaltverzögerungszeit ist, ohne dass sich der Pegelzustand am Ausgangs ändert. Diese Störfestigkeit wird durch die jeweilgen Übertragungseigenschaften eines Gatters bestimmt. 
+
+Die zugehörige Prüfschaltung ermittelt Anhand von Spannungsunterschieden die Empfindlichkeit gegenüber statischen Störungen. In der Praxis bedeutet dies das Anschalten konstanter Gleichspannungen am Eingang des Gatters und Vergleichen der zugehörigen Ausgangsspannung. Die bei der Messung aufgenommen Pegelunterschiede zwischen Ein- und Ausgangsspannung werden in relation gesetzt und ergeben eine Kenngröße, die als [statischer Störabstand](http://de.wikipedia.org/wiki/Logikpegel#Pegel) `SSA`<sup name="a2">[2](#f2) bezeichnet wird. Typischerweise besteht der größere statische Störabstand bei _High_-Pegel.
+
+[[images/Übertragungskennlinie_TTL-LSL.png]]
+>Abb. 2 - Übertragungskennlinie eines Inverters oder NAND-Gatters
+
+Die Abbildung zeigt den Unterschied zwischen Logik-ICs mit Standard-Logik-Pegel (DTL oder TTL) und LSL-Logik-Pegel. Deutlich wird, dass die Übertragungscharakteristik von der Versorgungsspannung `Us` beeinflusst wird (eine höhere Versorgungsspannung bietet störungsfestere Logik-Pegel<sup name="a3">[3](#f3)</sup> und der Spannungspegel für den Umschaltpunkt sinkt<sup name="a4">[4](#f4)</sup>). Die Kennlinien sind aber auch von der Temperatur (der Spannungspegel für den Umschaltpunkt nimmt bei höheren Temperaturen ab) und der Belastung des Gatters abhängig (bei höheren Lasten wird der obere, fast horizontale Teil der Kurve auf ein niedrigeres Spannungsniveau abgesenkt).
+
+Aufgrund von Fertigungstoleranzen variieren die Übertragungseigenschaften, sodass sowohl der Ausgangsspannungspegel als auch der Eingangsspannungspegel in einem Toleranzbereich angeordnet werden. Für die Praxis wesentlich sind die Grenzen vom Toleranzbereich, da Sie die garantierte Funktion auch bei ungünstigsten Situation beschreiben. Abbildung 3 stellt die Spannungsübertragungskennlinie (SpÜK) für die untere und obere Grenze der Versorgungsspannung (`Us(min) = 11,4 V` und `Us(max) = 17 V`), sowie für eine typische Spannung `Us = 15V` dar. Der statische Störabstand kann Anhand der dargestellten Kennlinien bestimmt werden. 
+
+[[images/Übertragungskennlinie_Us.png]]
+>Abb. 3 - Übertragungskennlinie mit Us(min), Us(max) und Us(15V)
+
+Folgend ein Beispiel für Us = 15V:
+Man stelle sich zwei hintereinander verbundene Logikgatter vor, wobei _High_ am Ausgang des ersten Gatters anliegt. Im ungünstigsten Fall beträgt die Ausgangsspannung für eine Versorgungsspannung von `Us = 15V` am Gatter Uoh(min) = 12,5V. Diese Spannung wird an den Eingang des nächsten Gatters angelegt. Damit _High_ dort sicher erkannt wird, braucht das Gatter eine Eingangsspannung von Uih(min) = 7,5V. Somit ist der garantierte Störabstand für _High_ `GSA(H)`<sup name="a5">[5](#f5)</sup>:
+
+    GSA(H) = Uoh(min) - Uih(min) = 12,5 - 7,5 = 5 V
+
+Mit anderen Worten, sofern das Eingangssignal (vom zweiten Gatter) mit einer Störspannung kleiner 5 V überlagert ist, ändert sich der logische Pegel am Ausgang nicht. Der garantierte Störabstand für _Low_ `GSA(L)`<sup name="a4">[4](#f4)</sup> hat einen ähnlichen Ausdruck:
+
+    GSA(L) = Uil(max) - Uol(max) = 4,5 - 1,7 = 2,8 V.
+
+Die Übertragungskennlinien zeigen auch, dass sich mit der Änderung der Versorgungsspannung der _High_-Pegel am Gatter-Ausgang zu einer Änderung des Störabstandes für _High_ führt, da die anderen Spannungswerte im Wesentlichen unverändert bleiben. Dies untermauert auch die Aussage, dass durch Verringerung der Versorgungsspannung die Störfestigkeit sinkt.
+
+## Dynamischer Störabstand
+Dynamische Störungen werden als Störimpulse definiert, deren Dauer kürzer ist als die mittlere Signallaufzeit `tpd`. Besonders zu beachten ist, dass bei einer Impulsdauer kürzer als die Hälfte der mittlere Signallaufzeit, das Störsignal bedeutend sein muss, damit es überhaupt zu einer Unterbrechung kommen kann. Je länger die Gatterlaufzeit ist, desto höher wird der dynamische Störabstand.
+
+Bei dynamischen Störungen darf die maximale Amplitude der Störspannung höher sein, als der oben beschreibene statische Störabstand. Der Grad der Störung wird durch die Größe der Energie vom Störsignal bestimmt, deren tatsächlicher Wert direkt proportional zum Störimpuls ist. Zu beachten ist, dass bei kurzen Impulsen mit sehr hoher Amplitude zwar das Gatter nicht gestört wird, jedoch im Extremfall zerstört werden kann.
+
+## Literatur
+* W. Hilberg: _Grundlagen elektronischer Schaltungen_. Oldenbourg Verlag, 2. Auflage, 1992, [ISBN 3486217623](https://books.google.de/books?id=JhuBDwAAQBAJ&pg=PA188#v=twopage&q&f=false) Seite 188-192.
+
+## Einzelnachweise
+1. <b name="f1"></b>[^](#a1)J. Franz: _EMV Störungssicherer Aufbau elektronischer Schaltungen_. Springer-Verlag, 3. Auflage 2008, [ISBN 3834892998](https://books.google.de/books?id=QXgSMh9PHOAC&pg=PA39#v=onepage&q&f=false) Seite 39-40.
+2. <b name="f2"></b>[^](#a2)A. Shah, M. Saglini, C. Weber: _Integrierte Schaltungen in Digitalen Systemen, Band 1: Schaltungstechnik, Logik, Codierung und Zähler_. Springer-Verlag, 1977, [ISBN 3764305886](https://books.google.de/books?id=Q66bBgAAQBAJ&pg=PA79#v=onepage&q&f=false) Seite 79.
+3. <b name="f3"></b>[^](#a3)[Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS](https://www.mikrocontroller.net/attachment/60068/Digitale_Schaltungen_1974_75.pdf). Seite 382. Archiv der [Siemens AG](http://www.siemens.com/shi).
+4. <b name="f4"></b>[^](#a4)[Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS](https://datasheetspdf.com/pdf-file/841527/ETC/FZH121/1). Seite 161. Archiv der [Siemens AG](http://www.siemens.com/shi).
+5. <b name="f5"></b>[^](#a5)A. Shah, M. Saglini, C. Weber: _Integrierte Schaltungen in Digitalen Systemen, Band 2: Speicher, Rechenschaltungen und Verdrahtungsprobleme_. Springer-Verlag, 1977, [ISBN 3034857438](https://books.google.de/books?id=LDmoBgAAQBAJ&pg=PA334#v=onepage&q&f=false) Seite 334-335.
