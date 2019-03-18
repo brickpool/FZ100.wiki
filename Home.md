@@ -21,6 +21,3 @@ Bitte beachten Sie den Haftungsausschluss und den Hinweis an Rechteinhaber:
 
 ## Siehe auch
 * [Allgemeine Beschreibung](Allgemeine-Beschreibung)
-
-## Einzelnachweise
-1. <b name="f1"></b>[^](#a1)[Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS](https://www.mikrocontroller.net/attachment/60068/Digitale_Schaltungen_1974_75.pdf). Seite 384. Archiv der [Siemens AG](http://www.siemens.com/shi)
