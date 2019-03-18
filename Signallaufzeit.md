@@ -6,7 +6,7 @@ Die mittlere Signallaufzeit bzw. [Gatterlaufzeit](http://de.wikipedia.org/wiki/G
 [[images/Gatterlaufzeit.png]]
 >Abb. 1 - Diagramm zur Signallaufzeit
 
-Die Abbildung zeigt die beiden Zeiten `tpdl` und `tpdh`, wobei typischerweise `tpdh > tpdl` ist. Die beiden Zeitwerte werden durch Referenzpunkte definiert, welche in der Abbildung den Spannungwert `Uref` besitzen. Für die Eingangsspannung liegt der Spannungswert für den Referenzpunkt bei 6V, was der mittleren Spannung der beiden Grenzwerte für die Eingangsspannung (`Uil(max) = 4,5V` und `Uih(min) = 7,5V`) der FZ 100 LSL-Serie entspricht. Für die Ausgangsspannung wird eine von der verwendeten Speisespannung (`Us = 12V` oder `Us = 15V`) abhängige Referenzspannung (`Us(12V) = 6V ` bzw. `Us(15V) = 7,5V`) verwendet.
+Die Abbildung zeigt die beiden Zeiten `tpdl` und `tpdh`, wobei typischerweise `tpdh > tpdl` ist. Die beiden Zeitwerte werden durch Referenzpunkte definiert, welche in der Abbildung den Spannungwert `Uref` besitzen. Laut definition liegt der Spannungswert für Uref üblicherweise bei 50%<sup name="a1">[1](#f1)</sup>. Für die im Datenbuch verwendeten Prüfschaltungen der FZ 100 LSL-Serie wurde jedoch eine abweichende Referenzspannung von 4,5V gewählt<sup name="a2">[2](#f2)</sup>.
 
 Um die durchschnittliche bzw. mittlere Signallaufzeit `tpd` zu ermitteln werden die beiden Zeitwerte `tpdf` und `tpdh` wie folgt verwendet:
 
@@ -20,6 +20,6 @@ Wenn die Differenz zwischen den Zeitwerten `tpdl` und `tpdh` nicht groß ist, ist
 
 Im Ergebnis zeigt sich, dass bei LSL-Logik-Gattern die gemessenen Zeitwerte in der Größenordnung von einigen hundert ns (`Ct = 10-100pF`) liegen. Zum Vergleich: die typische Gatterlaufzeit bei digitalen Standard-Logik-Gattern (z.B. für [TTL-Schaltkreise](http://de.wikipedia.org/wiki/Logikfamilie#Weitere_Logikfamilien)) liegt bei wenigen zehn ns (`Ct = 10-50pF`).
 
-## Literatur
-* Siemens: Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS. Archiv der [Siemens AG](http://www.siemens.com/shi). 1974.
-* U. Tietze, C. Schenk: _Halbleiter-Schaltungstechnik_. 9. Ausgabe. Springer-Verlag. 1989. [ISBN 3662119412](https://books.google.de/books?id=Ycp_BwAAQBAJ&lpg=PA219&dq=Gatterlaufzeit&hl=de&pg=PA167#v=onepage&q&f=false)
+## Einzelnachweise
+1. <b name="f1"></b>[^](#a1)U. Tietze, C. Schenk: _Halbleiter-Schaltungstechnik_. 9. Ausgabe. Springer-Verlag, 1989, ISBN 3662119412, S. 167 ([online](https://books.google.de/books?id=Ycp_BwAAQBAJ&lpg=PA219&dq=Gatterlaufzeit&hl=de&pg=PA167#v=onepage&q&f=false)).
+2. <b name="f2"></b>[^](#a2)Siemens (Hrsg.): _Datenbuch 1974/75 Band 1. Digitale Schaltungen MOS_. 1974, S. 163 ([PDF-Datei; 14,4 MB](http://www.fecegypt.com/uploads/dataSheet/1481030311_fzh171-etc.pdf)).
