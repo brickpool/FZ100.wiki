@@ -1,29 +1,29 @@
-Störspannungen, die zur Fehlfunktion führen könnten, werden hauptsächlich kapazitiv in das Gatter eingekoppelt und zwar überwiegend eingangsseitig Aufgrund parallel verlaufender Drähte. Diese Störsignale liegen als Impuls in Form eines exponentiell abnehmenden Signalverlauf vor, der mittels der Zeitkonstante `Tau = Ck*Rk` beschrieben werden, wobei **Ck** den kapazitiven und **Rk** der ohmschen Wert des gestörten Eingangskreises beschreibt<sup name="a1">[1](#f1)</sup>.
+Störspannungen, die zur Fehlfunktion führen könnten, werden hauptsächlich kapazitiv in das Gatter eingekoppelt und zwar überwiegend eingangsseitig Aufgrund parallel verlaufender Drähte. Diese Störsignale liegen als Impuls in Form eines exponentiell abnehmenden Signalverlauf vor, der mittels der Zeitkonstante `Tau = Ck*Rk` beschrieben werden, wobei `Ck` den kapazitiven und `Rk` der ohmschen Wert des gestörten Eingangskreises beschreibt<sup name="a1">[1](#f1)</sup>.
 
 In der Praxis ist es schwierig, das beschriebene _typische_ Störungsmuster bereitzustellen, sodass Messungen mit Rechteckimpulsen durchgeführt werden. Alle in den Datenbüchern angegebene Daten zum Störabstand (_dynamisch_ wie _statisch_) beziehen sich daher ausschließlich Prüfschaltungen, welche eingangsseitig ein Rechtecksignal verwenden.
 
 ## Statischer Störabstand
-Der statische Störabstand charakterisiert die Störfestigkeit von Störimpulsen, deren Einwirkdauer größer als die Schaltverzögerungszeit ist, ohne dass sich der Pegelzustand am Ausgangs ändert. Diese Störfestigkeit wird durch die jeweilgen Übertragungseigenschaften eines Gatters bestimmt. 
+Der statische Störabstand charakterisiert die [Störfestigkeit](http://de.wikipedia.org/w/index.php?title=St%C3%B6rfestigkeit) von Störimpulsen, deren Einwirkdauer größer als die Schaltverzögerungszeit ist, ohne dass sich der Pegelzustand am Ausgangs ändert. Diese Störfestigkeit wird durch die jeweilgen Übertragungseigenschaften eines Gatters bestimmt. 
 
-Die zugehörige Prüfschaltung ermittelt Anhand von Spannungsunterschieden die Empfindlichkeit gegenüber statischen Störungen. In der Praxis bedeutet dies das Anschalten konstanter Gleichspannungen am Eingang des Gatters und Vergleichen der zugehörigen Ausgangsspannung. Die bei der Messung aufgenommen Pegelunterschiede zwischen Ein- und Ausgangsspannung werden in relation gesetzt und ergeben eine Kenngröße, die als [statischer Störabstand](http://de.wikipedia.org/wiki/Logikpegel#Pegel) **SSA**<sup name="a2">[2](#f2)</sup> bezeichnet wird. Typischerweise besteht der größere statische Störabstand bei _High_-Pegel.
+Die zugehörige Prüfschaltung ermittelt Anhand von Spannungsunterschieden die Empfindlichkeit gegenüber statischen Störungen. In der Praxis bedeutet dies das Anschalten konstanter Gleichspannungen am Eingang des Gatters und Vergleichen der zugehörigen Ausgangsspannung. Die bei der Messung aufgenommen Pegelunterschiede zwischen Ein- und Ausgangsspannung werden in relation gesetzt und ergeben eine Kenngröße, die als [statischer Störabstand](http://de.wikipedia.org/wiki/Logikpegel#Pegel) _SSA_<sup name="a2">[2](#f2)</sup> bezeichnet wird. Typischerweise besteht der größere statische Störabstand bei _High_-Pegel.
 
 [[images/Übertragungskennlinie_TTL-LSL.png]]
 >Abb. 2 - Übertragungskennlinie eines Inverters oder NAND-Gatters
 
-Die Abbildung zeigt den Unterschied zwischen Logik-ICs mit Standard-Logik-Pegel (DTL oder TTL) und die verschiedenen LSL-Logik-Pegel für `Us = 12 V` und `Us = 15 V`. Auffällig ist, dass eine höhere Versorgungsspannung störungsfestere Logik-Pegel hervorruft. 
+Die Abbildung zeigt den Unterschied zwischen Logik-ICs mit Standard-Logik-Pegel ([DTL](http://de.wikipedia.org/wiki/Diode-Transistor-Logik) oder [TTL](http://de.wikipedia.org/wiki/Transistor-Transistor-Logik)) und die verschiedenen LSL-Logik-Pegel für `Us = 12 V` und `Us = 15 V`. Auffällig ist, dass eine höhere Versorgungsspannung störungsfestere Logik-Pegel hervorruft. 
 
-Aufgrund von Fertigungstoleranzen variieren die Übertragungseigenschaften, sodass sowohl der Ausgangsspannungspegel als auch der Eingangsspannungspegel in einem Toleranzbereich angeordnet werden. Für die Praxis wesentlich sind die Grenzen vom Toleranzbereich, da Sie die garantierte Funktion auch bei ungünstigsten Situation beschreiben. Die folgende Abbildung stellt die Spannungsübertragungskennlinien (**SpÜK**) für die untere und obere Grenze der Versorgungsspannung (`Us(min) = 11,4 V` und `Us(max) = 17 V`), sowie für eine typische Spannung `Us = 15V` dar: 
+Aufgrund von Fertigungstoleranzen variieren die Übertragungseigenschaften, sodass sowohl der Ausgangsspannungspegel als auch der Eingangsspannungspegel in einem Toleranzbereich angeordnet werden. Für die Praxis wesentlich sind die Grenzen vom Toleranzbereich, da Sie die garantierte Funktion auch bei ungünstigsten Situation beschreiben. Die folgende Abbildung stellt die Spannungsübertragungskennlinien (_SpÜK_) für die untere und obere Grenze der Versorgungsspannung (`Us(min) = 11,4 V` und `Us(max) = 17 V`), sowie für eine typische Spannung `Us = 15V` dar: 
 
 [[images/Übertragungskennlinie_Us.png]]
 >Abb. 3 - Übertragungskennlinie mit Us(min), Us(max) und Us(15V)
 
-Der statische Störabstand kann Anhand der dargestellten Kennlinien bestimmt werden. Folgend ein Beispiel für Us = 15V:
+Der statische Störabstand kann Anhand der dargestellten Kennlinien bestimmt werden. Folgend ein Beispiel für `Us = 15V`:
 
-Man stelle sich (mind. zwei) hintereinander verbundene Logikgatter vor, wobei _High_ am Ausgang des ersten Gatters anliegt. Im ungünstigsten Fall beträgt die Ausgangsspannung für eine Versorgungsspannung von `Us = 15V` am Gatter `Uoh(min) = 12,5V`. Diese Spannung wird an den Eingang des nächsten Gatters angelegt. Damit _High_ dort sicher erkannt wird, braucht das Gatter eine Eingangsspannung von `Uih(min) = 7,5V`. Somit ist der garantierte Störabstand für _High_ **GSA(H)**<sup name="a5">[5](#f5)</sup>:
+Man stelle sich hintereinander verbundene Logik-Gatter vor, wobei _High_ am Ausgang des ersten Gatters anliegt. Im ungünstigsten Fall beträgt die Ausgangsspannung für eine Versorgungsspannung von `Us = 15V` am Gatter `Uoh(min) = 12,5V`. Diese Spannung wird an den Eingang des nächsten Gatters angelegt. Damit _High_ dort sicher erkannt wird, braucht das Gatter eine Eingangsspannung von `Uih(min) = 7,5V`. Somit ist der garantierte Störabstand für _High_ _GSA(H)_<sup name="a5">[5](#f5)</sup>:
 
     GSA(H) = Uoh(min) - Uih(min) = 12,5 - 7,5 = 5 V
 
-Mit anderen Worten, sofern das Eingangssignal (vom zweiten Gatter) mit einer Störspannung kleiner 5 V überlagert ist, ändert sich der logische Pegel am Ausgang nicht. Der garantierte Störabstand für _Low_ **GSA(L)**<sup name="a5">[5](#f5)</sup> hat einen ähnlichen Ausdruck:
+Mit anderen Worten, sofern das Eingangssignal (vom zweiten Gatter) mit einer Störspannung kleiner 5 V überlagert ist, ändert sich der logische Pegel am Ausgang nicht. Der garantierte Störabstand für _Low_ _GSA(L)_<sup name="a5">[5](#f5)</sup> hat einen ähnlichen Ausdruck:
 
     GSA(L) = Uil(max) - Uol(max) = 4,5 - 1,7 = 2,8 V.
 
@@ -34,9 +34,9 @@ Dynamische Störungen werden als Störimpulse definiert, deren Dauer kürzer ist al
 
 Bei dynamischen Störungen darf die maximale Amplitude der Störspannung höher sein, als die oben beschriebene Werte für den statischen Störabstand. Der Grad der Störung wird durch die Größe der Energie vom Störsignal bestimmt, deren tatsächlicher Wert direkt proportional zum Störimpuls ist. Zu beachten ist, dass kurze Impulse mit hoher Amplitude zwar die Übertragungseigenschaft des Gatters nicht beeinflussen, jedoch im Extremfall zerstören.
 
-Die für den statischen Störabstand ermittelten Spannungswerte können als Spezialfall für den dynamischen Störabstand **DSA** angesehen werden<sup name="a5">[5](#f5)</sup>. Die Prüfschaltung zur Ermittlung des dynamische Störabstandes wird mittels Invertern oder NAND-Gattern unter Nutzung von Rechteckimpulsen bestimmt, deren Amplitude und Länge voneinander unabhängig, kontinuierlich geändert werden.
+Die für den statischen Störabstand ermittelten Spannungswerte können als Spezialfall für den dynamischen Störabstand _DSA_ angesehen werden<sup name="a5">[5](#f5)</sup>. Die Prüfschaltung zur Ermittlung des dynamische Störabstandes wird mittels [Inverter](Inverter) oder [NAND](NAND)-Gatter unter Nutzung von Rechteckimpulsen bestimmt, deren Amplitude und Länge voneinander unabhängig, kontinuierlich geändert werden.
 
-Das Verhalten des Gatters bei dynamischen Störungen kann besser durch Kurven als durch Kennwerte veranschaulicht werden. Hierzu wird die Amplitude des (störenden) Impulses in Abhängigkeit zur Zeit dargestellt. Die Abbildungen 4 und 5 zeigen solche speziellen Kurven, wobei sich die erste auf den logischen Zustand _Low_ am Eingang und die zweite auf den logischen Zustand _high_ bezieht. Bei positiver Logik stören nur die negativen Impulse den Zustand _High_ und für _Low_ nur die positiven Impulse.
+Das Verhalten des Gatters bei dynamischen Störungen kann besser durch Kurven als durch Kennwerte veranschaulicht werden. Hierzu wird die [Amplitude](https://de.wikipedia.org/wiki/Amplitude) des (störenden) Impulses in Abhängigkeit zur Zeit dargestellt. Die Abbildungen 4 und 5 zeigen solche speziellen Kurven, wobei sich die erste auf den logischen Zustand _Low_ am Eingang und die zweite auf den logischen Zustand _high_ bezieht. Bei positiver Logik stören nur die negativen Impulse den Zustand _High_ und für _Low_ nur die positiven Impulse.
 
 [[images/Übertragungskennlinie_DSA_low.png]]
 >Abb. 4 - Übertragungskennlinie DSA(L)

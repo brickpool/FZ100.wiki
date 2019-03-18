@@ -1,15 +1,15 @@
 Die FZ 100 LSL-Serie ist eine umfangreiche Familie digitaler integrierter Schaltungen in DTLZ-(Diode-Transistor-Logik mit Z-Diode)-Technik. Sie umfasst unter anderem Logikgatter, Pegelumsetzer, Flipflops als auch monostabile Kippstufen.
 
-Die Grundschaltungen dieser Serie wurden in Hinblick auf optimale Störsicherheit, Leistungsaufnahme bei langsamer Arbeitsgeschwindigkeit für die monolitische intergrierte Halbleitertechnik entwickelt. Die Grundschaltung eines Gatters besteht aus der Hintereinanderschaltung eines Diodengatters (UND-Schaltung) und eines Inverters. Das LSL-Gatter realisiert also die logische Verknüpfung **NAND**. Das folgende Bild zeigt die Grundschaltung eines LSL-Gatters<sup name="a1">[1](#f1)</sup>.
+Die Grundschaltungen dieser Serie wurden in Hinblick auf optimale Störsicherheit, Leistungsaufnahme bei langsamer Arbeitsgeschwindigkeit für die monolitische intergrierte Halbleitertechnik entwickelt. Die Grundschaltung eines Gatters besteht aus der Hintereinanderschaltung eines Diodengatters ([UND-Schaltung](http://de.wikipedia.org/wiki/Und-Gatter)) und eines [Inverters](http://de.wikipedia.org/wiki/Nicht-Gatter). Das LSL-Gatter realisiert also die logische Verknüpfung [NAND](http://de.wikipedia.org/wiki/NAND-Gatter). Das folgende Bild zeigt die Grundschaltung eines LSL-Gatters<sup name="a1">[1](#f1)</sup>.
 
 [[images/Grundschaltung.png]]
->Quelle: Siemens Datenbuch 1974/75 Band 1 - Digitale Schaltungen MOS
+>Quelle: Siemens Datenbuch 1974/75 Band 1. Digitale Schaltungen MOS
 
 Die Z-Diode dient zur Verschiebung des Pegels am Ausgang des Diodengatters und bewirkt, dass die Inverterstufe bei Anlegen des L-Potenzials (_Low_) an mindestens einem Eingang des Diodengatters mit Sicherheit gesperrt ist. Steuert man alle Eingänge, A ... B im Bild, mit dem H-Potenzial (_High_) an, dann sind die zugehörigen Gatterdioden gesperrt. Offene Eingänge entsprechen funktionsmäßig solchen, die an _High_ liegen. Die Inverterstufe wird über den 10k Widerstand, die Z-Diode und zwei hintereinander geschalteten Transistoren (Multi-Emitter) durchgesteuert, die zusammen die Eingangsbelastbarkeit ([Fan-In](http://de.wikipedia.org/wiki/Fan-Out#Fan-In)) erhöhen.
 
 Die Eingangsschwelle wird durch die Summe der Schwellspannungen von zwei SI-PN-Übergangen des Diodengatters, der Z-Diode und den zwei SI-PN-Übergängen der Multi-Emitter-Transistoren gebildet. Zur Erhöhung der Ausgangsbelastbarkeit ([Fan-Out](http://de.wikipedia.org/wiki/Fan-Out)) ist am Ausgang eine [Gegentaktendstufe](http://de.wikipedia.org/wiki/Gegentaktendstufe#Quasi-Komplementärendstufe) vorgesehen. Der Ausgangspegel im L-Zustand entspricht der Summe der Sättigungsspannung eines übersteuerten Transistoren und eines SI-PN-Überganges. Der Ausgangspegel im H-Zustand wird durch den 390 Ohm Widerstand im Kollektorkreis und die Sättigungsspannung des Transistors vom [Emitterfolger](http://de.wikipedia.org/wiki/Transistorgrundschaltungen#Kollektorschaltung_(Emitterfolger)) der Gegentaktendstufe bestimmt. 
 
-Sämtliche Schaltungen der FZ 100 LSL-Serie wurden im Kunststoff-Steckgehäuse nach [DIN 41866](http://de.wikipedia.org/wiki/Dual_in-line_package) geliefert:
+Sämtliche Schaltungen der FZ 100 LSL-Serie wurden im Kunststoff-Steckgehäuse nach DIN 41866 geliefert:
 
 - Kunststoff-Steckgehäuse, 20 A 8, 8 Anschlüsse, DIP
 - Kunststoff-Steckgehäuse, 20 A 14, 14 Anschlüsse, DIP
@@ -27,7 +27,7 @@ Die Schaltungen der FZ 100 LSL-Serie sind für mehrere Bereiche der im Betrieb z
 Die wesentlichen Eigenschaften der FZ 100 LSL-Serie sind:
 
 - breiter Einsatzbereich Speisespannung: 11,4V bis 17V (maximal 20V)
-- großer Störspannungsabstand: für _Low_ 5V und für _High_ 5..8V bei 12..15V Speisespannung
+- großer Störspannungsabstand: für _Low_ 5V und für _High_ 8V (5V @ 12V)
 - geringe mittlere Leistungsaufnahme: typische 27mW pro Gatter
 - Übertragungsverzögerungszeit: typisch 175ns (167ns @ 15V)
 - Taktfrequenz bei Flipflops: typisch 500 khz
@@ -43,11 +43,12 @@ Hiezu zählen die nur in Teilen kompatiblen integrierten Schaltkreise von [Motor
 
 ## Literatur
 * W. Hille, O. Schneider, K. Großmann, K. Lensch: _Elektro-Fachkunde 2: Energietechnik_. Springer-Verlag, 1991, ISBN 3322872092, S. 277 ff. ([online](https://books.google.de/books?id=M-x_BwAAQBAJ&lpg=PA276&dq=dtzl%20lsl&hl=de&pg=PA277#v=onepage&q&f=false)).
-* L. Borucki: _Digitaltechnik_. Springer-Verlag, 1989, ISBN 3322918009, S. 91 ff. ( [online](https://books.google.de/books?id=udWfBgAAQBAJ&lpg=PA91&dq=dtzl%20lsl&hl=de&pg=PA91#v=onepage&q&f=false)).
+* L. Borucki: _Digitaltechnik_. Springer-Verlag, 1989, ISBN 3322918009, S. 91 ff. ([online](https://books.google.de/books?id=udWfBgAAQBAJ&lpg=PA91&dq=dtzl%20lsl&hl=de&pg=PA91#v=onepage&q&f=false)).
 * F. Gütter: _Bausteine der langsamen störsicheren Logik-Serie FZ 100 in integrierter Halbleitertechnik_. In: Siemens Zeitschrift, Band 43, Teil 1, 1969, S. 21-24 ([online](https://books.google.de/books?hl=de&id=0nb2l5XUqAwC&dq=siemens+zeitschrift+1969&focus=searchwithinvolume&q=LSL)).
 * Pro Electron (Hrsg.): _Datenbuch. Halbleiter / Semiconductors / Semiconducteurs. 1975/1976_. Ausgabe 4. Franzis Verlag GmbH, 1975, ISBN 3772359426.
 
 ## Weblinks
+* [Dual in-line package](http://de.wikipedia.org/wiki/Dual_in-line_package) - Wikipedia
 * [Langsame störsichere Logik](https://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik) - Wikipedia
 
 ## Einzelnachweise
@@ -56,10 +57,10 @@ Hiezu zählen die nur in Teilen kompatiblen integrierten Schaltkreise von [Motor
 3. <b name="f3"></b>[^](#a3)R. Knäpper: _LSL Logikbaustein FZH251_. April 2003, Mediendatei Wikipedia, ([online](http://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik#/media/File:LSL_Logikbaustein_FZH251_IMGP5364.jpg)).
 4. <b name="f4"></b>[^](#a4)Valvo GmbH (Hrsg.): _Produktprogramm. Professionelle Integrierte Schaltungen, Mikroprozessoren_. April 1983, S. 52-53 ([PDF-Datei; 18,4 MB](http://www.ceipsa.com/datasheet/FZH111.pdf)).
 5. <b name="f5"></b>[^](#a5)TESLA Integrated Circuits (Hrsg.): [Digital integrate circuits - DTL](http://www.tesla-ic.com/cat/digital/dtl/), abgerufen am 18. Februar 2019.
-6. <b name="f6"></b>[^](#a6)Motorola Semiconductor Products Inc (Hrsg.): _The Integrated Circuit Data Book. MHTL Integrated Circuits_. 1968, Section 3 [(online)](https://archive.org/details/bitsavers_motoroladactronics03MHTL_2135309)).
-7. <b name="f7"></b>[^](#a7)ITT Semiconductors (Hrsg.): _Product Catalog 1974, _High Noise Immunity Logic (Hi-Nil) IC_. 1974, Section 5, 1-56 [online](https://archive.org/details/bitsavers_ittdataBootorProductCatalog_54440015/page/n433).
+6. <b name="f6"></b>[^](#a6)Motorola Semiconductor Products Inc (Hrsg.): _The Integrated Circuit Data Book. MHTL Integrated Circuits_. 1968, Section 3 ([online](https://archive.org/details/bitsavers_motoroladactronics03MHTL_2135309)).
+7. <b name="f7"></b>[^](#a7)ITT Semiconductors (Hrsg.): _Product Catalog 1974, _High Noise Immunity Logic (Hi-Nil) IC_. 1974, Section 5, 1-56 ([online](https://archive.org/details/bitsavers_ittdataBootorProductCatalog_54440015/page/n433)).
 8. <b name="f8"></b>[^](#a8)AEG-Telefunken, Fachbereich Halbleiter (Hrsg.): _Integrierte Halbleiter-Schaltungen DTLZ System, FP-Familie_. 1967
-9. <b name="f9"></b>[^](#a9)Texas Instruments Inc (Hrsg.): _1971 Integrated Circuit Catalog. High-Noise-Immunity Logic (HNIL) Summary_. 1971, Section 13 [online](https://archive.org/details/bitsavers_tidataBookrcuits13_180953).
-10. <b name="f10"></b>[^](#a10)Ingo Sangmeister: [Vergleich der deutschen FZ100-Familie mit der 300er USA-Reihe](http://www.ic-ts-histo.de/fad/ics/lsl/lslvergl.htm). In: [ic-ts-histo.de](http://www.ic-ts-histo.de), abgerufen am 18. Februar 2019.
+9. <b name="f9"></b>[^](#a9)Texas Instruments Inc (Hrsg.): _1971 Integrated Circuit Catalog. High-Noise-Immunity Logic (HNIL) Summary_. 1971, Section 13 ([online](https://archive.org/details/bitsavers_tidataBookrcuits13_180953)).
+10. <b name="f10"></b>[^](#a10)Ingo Sangmeister: [Vergleich der deutschen FZ100-Familie mit der 300er USA-Reihe](http://www.ic-ts-histo.de/fad/ics/lsl/lslvergl.htm). In: Webseite [ic-ts-histo.de](http://www.ic-ts-histo.de), abgerufen am 18. Februar 2019.
 11. <a name="f11"></a>[^](#a11)SGS-Ates Componenti elettronici S.p.A (Hrsg.): _SGS-ATES Professional Semiconductors Databook 2. 1975/76_. Mai 1975, S. 339-470 ([PDF-Datei; 6,0 MB](http://www.tekkna.it/open2b/var/catalog/product/files/803.pdf)).
-12. <a name="f12"></a>[^](#a12)Gentlemansparks: [Thread 1026198445. Looking for a functional datasheets of FZH291, FZH305, FZK101](http://control.com/thread/1026198445). In: Forumseintrag bei [control.com](http://control.com), abgerufen am 18. Februar 2019.
+12. <a name="f12"></a>[^](#a12)Gentlemansparks: [Looking for a functional datasheets of FZH291, FZH305, FZK101](http://control.com/thread/1026198445). In: Forumseintrag 1026198445 bei [control.com](http://control.com), abgerufen am 18. Februar 2019.
