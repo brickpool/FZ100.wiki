@@ -7,14 +7,14 @@ Der statische Störabstand charakterisiert die [Störfestigkeit](http://de.wikiped
 
 Die zugehörige Prüfschaltung ermittelt Anhand von Spannungsunterschieden die Empfindlichkeit gegenüber statischen Störungen. In der Praxis bedeutet dies das Anschalten konstanter Gleichspannungen am Eingang des Gatters und Vergleichen der zugehörigen Ausgangsspannung. Die bei der Messung aufgenommen Pegelunterschiede zwischen Ein- und Ausgangsspannung werden in relation gesetzt und ergeben eine Kenngröße, die als [statischer Störabstand](http://de.wikipedia.org/wiki/Logikpegel#Pegel) _SSA_<sup name="a2">[2](#f2)</sup> bezeichnet wird. Typischerweise besteht der größere statische Störabstand bei _High_-Pegel.
 
-[[images/Übertragungskennlinie_TTL-LSL.png]]
+[[images/Uebertragungskennlinie_TTL-LSL.png]]
 >Abb. 2 - Übertragungskennlinie eines Inverters oder NAND-Gatters
 
 Die Abbildung zeigt den Unterschied zwischen Logik-ICs mit Standard-Logik-Pegel ([DTL](http://de.wikipedia.org/wiki/Diode-Transistor-Logik) oder [TTL](http://de.wikipedia.org/wiki/Transistor-Transistor-Logik)) und die verschiedenen LSL-Logik-Pegel für `Us = 12 V` und `Us = 15 V`. Auffällig ist, dass eine höhere Versorgungsspannung störungsfestere Logik-Pegel hervorruft. 
 
 Aufgrund von Fertigungstoleranzen variieren die Übertragungseigenschaften, sodass sowohl der Ausgangsspannungspegel als auch der Eingangsspannungspegel in einem Toleranzbereich angeordnet werden. Für die Praxis wesentlich sind die Grenzen vom Toleranzbereich, da Sie die garantierte Funktion auch bei ungünstigsten Situation beschreiben. Die folgende Abbildung stellt die Spannungsübertragungskennlinien (_SpÜK_) für die untere und obere Grenze der Versorgungsspannung (`Us(min) = 11,4 V` und `Us(max) = 17 V`), sowie für eine typische Spannung `Us = 15V` dar: 
 
-[[images/Übertragungskennlinie_Us.png]]
+[[images/Uebertragungskennlinie_Us.png]]
 >Abb. 3 - Übertragungskennlinie mit Us(min), Us(max) und Us(15V)
 
 Der statische Störabstand kann Anhand der dargestellten Kennlinien bestimmt werden. Folgend ein Beispiel für `Us = 15V`:
@@ -36,13 +36,13 @@ Bei dynamischen Störungen darf die maximale Amplitude der Störspannung höher sei
 
 Die für den statischen Störabstand ermittelten Spannungswerte können als Spezialfall für den dynamischen Störabstand _DSA_ angesehen werden<sup name="a5">[5](#f5)</sup>. Die Prüfschaltung zur Ermittlung des dynamische Störabstandes wird mittels [Inverter](Inverter) oder [NAND](NAND)-Gatter unter Nutzung von Rechteckimpulsen bestimmt, deren Amplitude und Länge voneinander unabhängig, kontinuierlich geändert werden.
 
-Das Verhalten des Gatters bei dynamischen Störungen kann besser durch Kurven als durch Kennwerte veranschaulicht werden. Hierzu wird die [Amplitude](https://de.wikipedia.org/wiki/Amplitude) des (störenden) Impulses in Abhängigkeit zur Zeit dargestellt. Die Abbildungen 4 und 5 zeigen solche speziellen Kurven, wobei sich die erste auf den logischen Zustand _Low_ am Eingang und die zweite auf den logischen Zustand _high_ bezieht. Bei positiver Logik stören nur die negativen Impulse den Zustand _High_ und für _Low_ nur die positiven Impulse.
+Das Verhalten des Gatters bei dynamischen Störungen kann besser durch Kurven als durch Kennwerte veranschaulicht werden. Hierzu wird die [Amplitude](https://de.wikipedia.org/wiki/Amplitude) des (störenden) Impulses in Abhängigkeit zur Zeit dargestellt. Die folgende Abbildung zeigt solch speziellen Kurven, wobei sich die erste auf die LSL-Serie und die zweite auf die TTL-Serie bezieht: 
 
-[[images/Übertragungskennlinie_DSA_low.png]]
->Abb. 4 - Übertragungskennlinie DSA(L)
+[[images/Uebertragungskennlinie_DSA.png]]
+>Abb. 4 - Übertragungskennlinie DSA
+> Quelle: in Anlehnung an Figure XI.83 und XI.84, _Integrierte Schaltungen in Digitalen Systemen, Band 2_<sup name="a5">[5](#f5)</sup>
 
-[[images/Übertragungskennlinie_DSA_high.png]]
->Abb. 5 - Übertragungskennlinie DSA(H)
+Bei positiver Logik stören nur die negativen Impulse den Zustand _High_ und für _Low_ nur die positiven Impulse.
 
 ## Literatur
 * W. Hilberg: _Grundlagen elektronischer Schaltungen_. 2. Auflage. Oldenbourg Verlag, 1992, ISBN 3486217623, S. 188-192 ([online](https://books.google.de/books?id=JhuBDwAAQBAJ&pg=PA188#v=twopage&q&f=false)).
