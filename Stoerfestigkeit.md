@@ -32,17 +32,16 @@ Deutlich wird, dass die Übertragungscharakteristik von der Versorgungsspannung `
 ## Dynamischer Störabstand
 Dynamische Störungen werden als Störimpulse definiert, deren Dauer kürzer ist als die mittlere Signallaufzeit `tpd`. Besonders zu beachten ist, dass bei einer Impulsdauer kürzer als die Hälfte der mittlere Signallaufzeit, das Störsignal bedeutend sein muss, damit es überhaupt zu einer Unterbrechung kommen kann. Je länger die Gatterlaufzeit ist, desto höher wird der dynamische Störabstand.
 
-Bei dynamischen Störungen darf die maximale Amplitude der Störspannung höher sein, als die oben beschriebene Werte für den statischen Störabstand. Der Grad der Störung wird durch die Größe der Energie vom Störsignal bestimmt, deren tatsächlicher Wert direkt proportional zum Störimpuls ist. Zu beachten ist, dass kurze Impulse mit hoher Amplitude zwar die Übertragungseigenschaft des Gatters nicht beeinflussen, jedoch im Extremfall zerstören.
+Bei dynamischen Störungen darf die maximale Amplitude der Störspannung höher sein, als die oben beschriebene Werte für den statischen Störabstand. Der Grad der Störung wird durch die Größe der Energie vom Störsignal bestimmt, deren tatsächlicher Wert direkt proportional zum Störimpuls ist.
 
 Die für den statischen Störabstand ermittelten Spannungswerte können als Spezialfall für den dynamischen Störabstand _DSA_ angesehen werden<sup name="a5">[5](#f5)</sup>. Die Prüfschaltung zur Ermittlung des dynamische Störabstandes wird mittels [Inverter](Inverter) oder [NAND](NAND)-Gatter unter Nutzung von Rechteckimpulsen bestimmt, deren Amplitude und Länge voneinander unabhängig, kontinuierlich geändert werden.
 
-Das Verhalten des Gatters bei dynamischen Störungen kann besser durch Kurven als durch Kennwerte veranschaulicht werden. Hierzu wird die [Amplitude](https://de.wikipedia.org/wiki/Amplitude) des (störenden) Impulses in Abhängigkeit zur Zeit dargestellt. Die folgende Abbildung zeigt solch speziellen Kurven, wobei sich die erste auf die LSL-Serie und die zweite auf die TTL-Serie bezieht: 
+Das Verhalten des Gatters bei dynamischen Störungen kann besser durch Kurven als durch Kennwerte veranschaulicht werden. Hierzu wird die [Amplitude](https://de.wikipedia.org/wiki/Amplitude) des (störenden) Impulses in Abhängigkeit zur Zeit dargestellt. Die folgende Abbildung zeigt solch speziellen Kurven für _High_, wobei sich die obere auf die LSL-Serie und die untere auf eine Standard-TTL-Serie bezieht:
 
 [[images/Uebertragungskennlinie_DSA.png]]
->Abb. 4 - Übertragungskennlinie DSA
-> Quelle: in Anlehnung an Figure XI.83 und XI.84, _Integrierte Schaltungen in Digitalen Systemen, Band 2_<sup name="a5">[5](#f5)</sup>
+>Abb. 4 - DSA-Übertragungskennlinie (Quelle: in Anlehnung an Figure XI.83 und XI.84 aus _Integrierte Schaltungen in Digitalen Systemen, Band 2_<sup name="a5">[5](#f5)</sup>)
 
-Bei positiver Logik stören nur die negativen Impulse den Zustand _High_ und für _Low_ nur die positiven Impulse.
+Bei positiver Logik stören nur die negativen Impulse den Zustand _High_ und für _Low_ nur die positiven Impulse. Zu beachten ist, dass kurze Impulse mit hoher Amplitude zwar die Übertragungseigenschaft des Gatters nicht beeinflussen, jedoch im Extremfall können hohe positive Spannungen größer _High_ bzw. negative Spannungen kleiner _Low_ den Baustein zerstören.
 
 ## Literatur
 * W. Hilberg: _Grundlagen elektronischer Schaltungen_. 2. Auflage. Oldenbourg Verlag, 1992, ISBN 3486217623, S. 188-192 ([online](https://books.google.de/books?id=JhuBDwAAQBAJ&pg=PA188#v=twopage&q&f=false)).
