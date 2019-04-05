@@ -1,7 +1,7 @@
 ## Typenübersicht ODER-Glieder
 Typ | Funktion
 --- | ---
-FZH151/155 | 2 **UND/ODER-Gatter**, davon 1 ODER-Gatter mit zusäzlichem Basisanschluss
+[FZH151/155](FZH151) | 2 **UND/ODER-Kombinationsgatter**, davon 1 Gatter mit zusäzlichem Basisanschluss
 [FZH291/295](FZH291) | 4 **ODER-Gatter** mit je 2 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss
 
 ## Beschreibung
