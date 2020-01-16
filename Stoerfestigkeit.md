@@ -1,6 +1,6 @@
 Störspannungen, die zur Fehlfunktion führen könnten, werden hauptsächlich kapazitiv in das Gatter eingekoppelt und zwar überwiegend eingangsseitig Aufgrund parallel verlaufender Drähte. Diese Störsignale liegen als Impuls in Form eines exponentiell abnehmenden Signalverlauf vor, der mittels der Zeitkonstante `Tau = Ck*Rk` beschrieben werden, wobei `Ck` den kapazitiven und `Rk` der ohmschen Wert des gestörten Eingangskreises beschreibt<sup name="a1">[1](#f1)</sup>.
 
-In der Praxis ist es schwierig, das beschriebene _typische_ Störungsmuster bereitzustellen, sodass Messungen mit Rechteckimpulsen durchgeführt werden. Alle in den Datenbüchern angegebenen Daten zum Störabstand (_dynamisch_ wie _statisch_) beziehen sich daher ausschließlich Prüfschaltungen, welche eingangsseitig ein Rechtecksignal verwenden.
+In der Praxis ist es schwierig, das beschriebene _typische_ Störungsmuster bereitzustellen, sodass Messungen mit Rechteckimpulsen durchgeführt werden. Alle in den Datenbüchern angegebenen Daten zum Störabstand (_dynamisch_ wie _statisch_) beziehen sich daher ausschließlich auf Prüfschaltungen, welche eingangsseitig ein Rechtecksignal verwenden.
 
 ## Statischer Störabstand
 Der statische Störabstand charakterisiert die [Störfestigkeit](http://de.wikipedia.org/w/index.php?title=St%C3%B6rfestigkeit) von Störimpulsen, deren Einwirkdauer größer als die Schaltverzögerungszeit ist, ohne dass sich der Pegelzustand am Ausgangs ändert. Diese Störfestigkeit wird durch die jeweilgen Übertragungseigenschaften eines Gatters bestimmt. 
