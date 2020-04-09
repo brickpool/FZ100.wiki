@@ -12,7 +12,7 @@ Die Typen sind einerseits nach Seriennummer als auch nach Funktionen sortiert. D
 
 Die Gatterschaltungen, die im Ursprung diskret mit Dioden und Transistoren aufgebaut, dann in Dünn- und Dickschichttechnologie und hier mit der FZ 100 LSL-Serie zu einer monolithischen Schaltkreisfamilie weiterentwickelt wurde, sind heute bedeutungslos geworden. 
 
-Ich wünsche ich Allen viel Spaß beim Stöbern in der FZ 100 LSL-Serie.
+Ich wünsche Allen viel Spaß beim Stöbern in der FZ 100 LSL-Serie.
 
 ## Hinweis für die Beiträge
 Bitte beachten Sie den Haftungsausschluss und den Hinweis an Rechteinhaber:
