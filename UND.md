@@ -1,7 +1,7 @@
 ## Typenübersicht UND-Glieder
 Typ | Funktion
 --- | ---
-FZH151/155 | 2 **UND/ODER-Gatter**, davon 1 ODER-Gatter mit zusäzlichem Basisanschluss
+[FZH151/155](FZH151) | 2 **UND/ODER-Kombinationsgatter**, davon 1 Gatter mit zusäzlichem Basisanschluss
 [FZH251/255](FZH251) | 4 **UND-Gatter** mit je 2 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss
 
 ## Beschreibung

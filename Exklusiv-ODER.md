@@ -1,7 +1,7 @@
 ## Typenübersicht Exklusiv-ODER-Glieder
 Typ | Funktion
 --- | ---
-FZH271/275 | 4 **Exklusiv-ODER-Gatter** mit je 2 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss
+[FZH271/275](FZH271) | 4 **Exklusiv-ODER-Gatter** mit je 2 Eingängen, davon 2 Gatter mit zusätzlichem Basisanschluss
 
 ## Beschreibung
 
