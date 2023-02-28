@@ -35,7 +35,7 @@ Die wesentlichen Eigenschaften der FZ 100 LSL-Serie sind:
 
 Durch die Verwendung eines aussen anschaltbaren Kondensator kann die dynamische Störsicherheit noch weiter gesteigert werden.
 
-Die integrierten Schaltungen der Serie FZ 100 von [Siemens](http://de.wikipedia.org/wiki/Infineon#Geschichte) wurden über fast zwei Jahrzehnte produziert (ca. 1964<sup name="a2">[2](#f2)</sup> bis 1987<sup name="a3">[3](#f3)</sup>) und sind kompatibel mit der Serie FZ 100<sup name="a4">[4](#f4)</sup> (Reihe 30) von [Valvo](http://de.wikipedia.org/wiki/Valvo) sowie der Serie MZ 100<sup name="a5">[5](#f5)</sup> von [Tesla](http://www.tesla-ic.com).
+Die integrierten Schaltungen der Serie FZ 100 von [Siemens](http://de.wikipedia.org/wiki/Infineon#Geschichte) wurden über fast zwei Jahrzehnte produziert (ca. 1964<sup name="a2">[2](#f2)</sup> bis 1987<sup name="a3">[3](#f3)</sup>) und sind kompatibel mit der Serie FZ 100<sup name="a4">[4](#f4)</sup> (Reihe 30) von [Valvo](http://de.wikipedia.org/wiki/Valvo) sowie der Serie MZ 100<sup name="a5">[5](#f5)</sup> von [Tesla](https://de.wikipedia.org/wiki/Tesla_a.s.).
 
 Weitere gebräuchliche Namen bzw. Marken digitaler integrierter Schaltkreisfamilien mit ähnlichen Kenndaten zur LSL-Schaltkreisfamilie lauten: DTLZ = Dioden-Transistor-Logik mit Zenerdioden (Zenerdioden-DTL-System), HLL = High Level Logic-Familie (Hochpegel-Logikfamilie), HTL = High Level Transistor Logic (Hochpegel-Transistorlogik), HNIL = High Noise Immunity Logic (Logik für hohe Störfestigkeit).
 
@@ -56,7 +56,7 @@ Hiezu zählen die nur in Teilen kompatiblen integrierten Schaltkreise von [Motor
 2. <b name="f2"></b>[^](#a2)R. Hahn: _SIMATIC - Erfolg mit System: Vom Transistor zur Totally Integrated Automation_. Publicis MCD Verlag, April 2001, ISBN 3895781150, S. 71 ([online](https://books.google.de/books?id=WmnqMTNC25wC&lpg=PP1&hl=de&pg=PA71#v=onepage&q&f=false)).
 3. <b name="f3"></b>[^](#a3)R. Knäpper: _LSL Logikbaustein FZH251_. April 2003, Mediendatei Wikipedia, ([online](http://de.wikipedia.org/wiki/Langsame_st%C3%B6rsichere_Logik#/media/File:LSL_Logikbaustein_FZH251_IMGP5364.jpg)).
 4. <b name="f4"></b>[^](#a4)Valvo GmbH (Hrsg.): _Produktprogramm. Professionelle Integrierte Schaltungen, Mikroprozessoren_. April 1983, S. 52-53 ([PDF-Datei; 18,4 MB](http://www.ceipsa.com/datasheet/FZH111.pdf)).
-5. <b name="f5"></b>[^](#a5)TESLA Integrated Circuits (Hrsg.): [Digital integrate circuits - DTL](http://www.tesla-ic.com/cat/digital/dtl/), abgerufen am 18. Februar 2019.
+5. <b name="f5"></b>[^](#a5)TESLA Integrated Circuits (Hrsg.): [Digital integrate circuits - DTL](https://web.archive.org/web/20210508154437/http://www.tesla-ic.com/cat/digital/dtl/), Archiv vom 8. Mai 2021.
 6. <b name="f6"></b>[^](#a6)Motorola Semiconductor Products Inc (Hrsg.): _The Integrated Circuit Data Book. MHTL Integrated Circuits_. 1968, Section 3 ([online](https://archive.org/details/bitsavers_motoroladactronics03MHTL_2135309)).
 7. <b name="f7"></b>[^](#a7)ITT Semiconductors (Hrsg.): _Product Catalog 1974, High Noise Immunity Logic (Hi-Nil) IC_. 1974, Section 5, 1-56 ([online](https://archive.org/details/bitsavers_ittdataBootorProductCatalog_54440015/page/n433)).
 8. <b name="f8"></b>[^](#a8)AEG-Telefunken, Fachbereich Halbleiter (Hrsg.): _Integrierte Halbleiter-Schaltungen DTLZ System, FP-Familie_. 1967
