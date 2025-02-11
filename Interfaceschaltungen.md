@@ -2,7 +2,7 @@
 Typ | Funktion
 --- | ---
 [FZH161/165](FZH161) | 4 **Pegelwandler LSL-TTL** mit zusätzlichen Basisanschlüssen
-[FZH181/185](FZH181) | 4 **Pegelwandler TTL-LSL**
+[FZH181/185](FZH181) | 4 **Pegelwandler TTL-LSL** mit je 2 Eingängen und offenem Kollektor
 [FZH211S/215S](FZH211S) | 4 **NAND-Treiber/Pegelwandler** mit je 2 Eingängen und offenem Kollektor, davon 2 Gatter mit zusätzlichem Basisanschluss
 
 ## Beschreibung
