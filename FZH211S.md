@@ -71,4 +71,4 @@ F-Signal-Laufzeit<sup name="a6">[6](#f6)</sup> | ./. | 200 | ns
 * [FZH181/185](FZH181)
 
 ## Weblinks
-* [Datenblatt als PDF](http://pdf.datasheetcatalog.com/datasheets/120/493248_DS.pdf)
+* [Datenblatt als PDF](https://www.mikrocontroller.net/attachment/410939/lsl.pdf)
